@@ -1,0 +1,349 @@
+{
+  "main": {
+    "id": "bda99e729416cf1b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a7d9e1f2c06e950e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cec53c959235cc6c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/📋Creation Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📋Creation Notes"
+            }
+          },
+          {
+            "id": "e9ed19813326da9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/📋Creation Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📋Creation Notes"
+            }
+          },
+          {
+            "id": "9de658d9421c6ea0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/📋Creation Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📋Creation Notes"
+            }
+          },
+          {
+            "id": "e59b92d23793e14a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🫧 Poiyomi Features.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🫧 Poiyomi Features"
+            }
+          },
+          {
+            "id": "1fa91640163b411e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🫧 Poiyomi Features.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🫧 Poiyomi Features"
+            }
+          },
+          {
+            "id": "a1caf4b054cf2ac0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📔 Software Documentation/📓 Unity/🟧 Unity Project Setup.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🟧 Unity Project Setup"
+            }
+          },
+          {
+            "id": "308e2bde417e1c74",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📔 Software Documentation/📓 Unity/🟩 Uploading the avatar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🟩 Uploading the avatar"
+            }
+          },
+          {
+            "id": "3600d7c07e3c7d52",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📔 Software Documentation/📓 Unity/🟩 Uploading the avatar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🟩 Uploading the avatar"
+            }
+          },
+          {
+            "id": "b8473e41d1e4794d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🎓 Avatar Creation/Creating a customization menu in Blender.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Creating a customization menu in Blender"
+            }
+          }
+        ],
+        "currentTab": 8
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "415d9e6141a0da6a",
+    "type": "split",
+    "children": [
+      {
+        "id": "045703b97eb50ca2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "73f57c51d8119cd1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "103db4cc28ed7ba0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "42ef113c4aba2fc7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 345.5
+  },
+  "right": {
+    "id": "92900b71631b345e",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d5cd5fe4ade66d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d23891605f54b18",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Setup/Creating the Unity project.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Creating the Unity project"
+            }
+          },
+          {
+            "id": "4eeca232b2426d2d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Setup/Creating the Unity project.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Creating the Unity project"
+            }
+          },
+          {
+            "id": "2e3e6c8e57e4c750",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "54c456896c9a0f8e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e87a5f3d024c78b5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Setup/Creating the Unity project.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Creating the Unity project"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "73f57c51d8119cd1",
+  "lastOpenFiles": [
+    "📔 Software Documentation/📓 Unity/Static/Unity_PipelineManager.png",
+    "📔 Software Documentation/📓 Unity/🟩 Uploading the avatar.md",
+    "📔 Software Documentation/📓 Unity/Static/Unity_AvatarID.png",
+    "📔 Software Documentation/📓 Unity/Static/Unity_Android.png",
+    "📔 Software Documentation/📓 Unity/🟧 Unity Project Setup.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static/Gremlin_RimLighting2.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🫧 Poiyomi Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static/Gremlin_RimLighting.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static/Toastacuga_Sketch3.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/📋Creation Notes.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static/Toastacuga_Sketch2.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static/Toastacuga_Sketch1.png",
+    "📔 Software Documentation/📗 Substance Painter/Static/Substance_ShadingBlackWhite.png",
+    "📔 Software Documentation/📗 Substance Painter/Static/Substance_ShadingNewMethod.png",
+    "📔 Software Documentation/📗 Substance Painter/Static/Substance_ShadingOneColor.png",
+    "📔 Software Documentation/📗 Substance Painter/🌳 Substance Painter Advanced.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/👥 Avatar Bases/index.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/ℹ️ Avatar Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/📗 Substance Painter Projects.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/🔎 FAQ.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/📤 Blender Export Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/🥡 Unity Import Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/🫧 Poiyomi Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/🔎 FAQ.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐱 Tasque Manager/📌 Tasque Manager.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐱 Tasque Manager/ℹ️ Avatar Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/ℹ️ Avatar Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🔎 FAQ.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/ℹ️ Avatar Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📌 Gouganoid Setup Guide.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🫧 Poiyomi Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🥡 Unity Import Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📤 Blender Export Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📗 Substance Painter Projects.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/📌 Gremlin.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🥡 Unity Import Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static",
+    "📑 Avatar Documentation/👥 Avatar Bases/👥 Avatar Bases/Static",
+    "📑 Avatar Documentation/👥 Avatar Bases/👥 Avatar Bases",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐱 Tasque Manager/Static",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/Static",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/libQt6Core.so.6.5.8",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/libQt6Core.so.6",
+    "📑 Avatar Documentation/👥 Avatar Bases/🦈 Sharkonoid/Static",
+    "index",
+    "Untitled.canvas"
+  ]
+}

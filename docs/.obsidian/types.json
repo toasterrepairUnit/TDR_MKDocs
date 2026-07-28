@@ -1,0 +1,11 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Weight": "number",
+    "empty": "checkbox",
+    "retitle": "checkbox",
+    "renamed": "checkbox"
+  }
+}

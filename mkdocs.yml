@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
+site_name: TDR Docs
+site_url: https://mydomain.org/mysite
+site_description: Documentation for Toastador's avatars
+site_author: Toastador
+copyright: Toastador 2026
+docs_dir: docs
+theme:
+    features:
+    - search.suggest
+    - search.highlighting
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+    - navigation.instant.preview
+    - navigation.tabs
+    - navigation.path
+    name: material
+    palette:
+        scheme: slate
+        primary: indigo
+plugins:
+  - search
+  - social
+  - tags
+  - obsidian-bridge
+  - mkdocs-nav-weight:
+      section_renamed: false
+      index_weight: -10
+      warning: true
+      reverse: true
+      headless_included: false
+      default_page_weight: 0
+draft_docs: |
+    drafts/
+markdown_extensions:
+  - obsidian_media_mkdocs
+  - obsidian_callouts
+  - toc:
+      permalink: true
