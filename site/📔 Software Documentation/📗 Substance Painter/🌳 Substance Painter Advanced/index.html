@@ -1,0 +1,3475 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for Toastador's avatars">
+      
+      
+        <meta name="author" content="Toastador">
+      
+      
+        <link rel="canonical" href="https://mydomain.org/mysite/%F0%9F%93%94%20Software%20Documentation/%F0%9F%93%97%20Substance%20Painter/%F0%9F%8C%B3%20Substance%20Painter%20Advanced/">
+      
+      
+        <link rel="prev" href="../%F0%9F%8C%B1%20Substance%20Painter%20Basics/">
+      
+      
+        <link rel="next" href="../../%F0%9F%93%98%20Poiyomi/%F0%9F%93%9A%20Understanding%20Poiyomi/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>🌳 Substance Painter Advanced - TDR Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+<meta property="og:type" content="website" />
+<meta property="og:title" content="🌳 Substance Painter Advanced - TDR Docs" />
+<meta property="og:description" content="Documentation for Toastador's avatars" />
+<meta property="og:image" content="https://mydomain.org/mysite/assets/images/social/%F0%9F%93%94%20Software%20Documentation/%F0%9F%93%97%20Substance%20Painter/%F0%9F%8C%B3%20Substance%20Painter%20Advanced.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://mydomain.org/mysite/%F0%9F%93%94%20Software%20Documentation/%F0%9F%93%97%20Substance%20Painter/%F0%9F%8C%B3%20Substance%20Painter%20Advanced/" />
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:title" content="🌳 Substance Painter Advanced - TDR Docs" />
+<meta property="twitter:description" content="Documentation for Toastador's avatars" />
+<meta property="twitter:image" content="https://mydomain.org/mysite/assets/images/social/%F0%9F%93%94%20Software%20Documentation/%F0%9F%93%97%20Substance%20Painter/%F0%9F%8C%B3%20Substance%20Painter%20Advanced.png" />
+</head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#layer-effects" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="TDR Docs" class="md-header__button md-logo" aria-label="TDR Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TDR Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              🌳 Substance Painter Advanced
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../%F0%9F%93%93%20Unity/%F0%9F%9F%A5%20Unity%20And%20VCC%20Setup/" class="md-tabs__link">
+          
+  
+  
+  📔 Software Documentation
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%91%A5%20Avatar%20Bases/" class="md-tabs__link">
+          
+  
+  
+  📑 Avatar Documentation
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../%F0%9F%8E%93%20Avatar%20Creation/Twist%20Bones/" class="md-tabs__link">
+          
+  
+  
+  🎓 Avatar Creation
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  🍞 Welcome to TDR Docs
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="TDR Docs" class="md-nav__button md-logo" aria-label="TDR Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    TDR Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📔 Software Documentation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📔 Software Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_1" id="__nav_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📓 Unity
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📓 Unity
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%F0%9F%93%93%20Unity/%F0%9F%9F%A5%20Unity%20And%20VCC%20Setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🟥 Unity And VCC Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%F0%9F%93%93%20Unity/%F0%9F%9F%A7%20Unity%20Project%20Setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🟧 Unity Project Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%F0%9F%93%93%20Unity/%F0%9F%9F%A9%20Uploading%20the%20avatar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🟩 Uploading the avatar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%F0%9F%93%93%20Unity/%F0%9F%93%A6%20Prerequisite%20Packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📦 Prerequisite Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1_2" id="__nav_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📗 Substance Painter
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📗 Substance Painter
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%F0%9F%8C%B1%20Substance%20Painter%20Basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🌱 Substance Painter Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🌳 Substance Painter Advanced
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🌳 Substance Painter Advanced
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#fill-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fill Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paint-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paint Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#filter-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Filter Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generator-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generator Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_3" id="__nav_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📘 Poiyomi
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📘 Poiyomi
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%F0%9F%93%98%20Poiyomi/%F0%9F%93%9A%20Understanding%20Poiyomi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📚 Understanding Poiyomi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_4" id="__nav_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📙 Blender
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📙 Blender
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%F0%9F%93%99%20Blender/%F0%9F%93%80%20Blender%20Customization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📀 Blender Customization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📑 Avatar Documentation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📑 Avatar Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    👥 Avatar Bases
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    👥 Avatar Bases
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_1" id="__nav_2_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Intro
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Intro
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%91%A5%20Avatar%20Bases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Intro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_2" id="__nav_2_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🐌 Dragoonoid 🆕
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🐌 Dragoonoid 🆕
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%8C%20Dragoonoid%20%F0%9F%86%95/%F0%9F%93%8C%20Dragoonoid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Dragoonoid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%8C%20Dragoonoid%20%F0%9F%86%95/%F0%9F%93%A4%20Blender%20Export%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📤 Blender Export Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%8C%20Dragoonoid%20%F0%9F%86%95/%F0%9F%93%97%20Substance%20Painter%20Projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📗 Substance Painter Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%8C%20Dragoonoid%20%F0%9F%86%95/%F0%9F%A5%A1%20Unity%20Import%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🥡 Unity Import Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%8C%20Dragoonoid%20%F0%9F%86%95/%F0%9F%AB%A7%20Poiyomi%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🫧 Poiyomi Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%8C%20Dragoonoid%20%F0%9F%86%95/%E2%84%B9%EF%B8%8F%20Avatar%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ℹ️ Avatar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%8C%20Dragoonoid%20%F0%9F%86%95/%F0%9F%93%8BCreation%20Notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📋Creation Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_3" id="__nav_2_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🐈‍⬛ Gouganoid
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🐈‍⬛ Gouganoid
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%F0%9F%93%8C%20Gouganoid%20Setup%20Guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Gouganoid Setup Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%F0%9F%93%A4%20Blender%20Export%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📤 Blender Export Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%F0%9F%93%97%20Substance%20Painter%20Projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📗 Substance Painter Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%F0%9F%A5%A1%20Unity%20Import%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🥡 Unity Import Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%F0%9F%AB%A7%20Poiyomi%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🫧 Poiyomi Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%E2%84%B9%EF%B8%8F%20Avatar%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ℹ️ Avatar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%F0%9F%93%8BCreation%20Notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📋Creation Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20Gouganoid/%F0%9F%94%8E%20FAQ/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Frequently asked questions/Help zone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_4" id="__nav_2_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🐺 Protonoid
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🐺 Protonoid
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%F0%9F%93%8C%20Protonoid%20Setup%20Guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Protonoid Setup Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%F0%9F%93%A4%20Blender%20Export%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📤 Blender Export Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%F0%9F%93%97%20Substance%20Painter%20Projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📗 Substance Painter Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%F0%9F%A5%A1%20Unity%20Import%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🥡 Unity Import Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%F0%9F%AB%A7%20Poiyomi%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🫧 Poiyomi Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%E2%84%B9%EF%B8%8F%20Avatar%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ℹ️ Avatar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%F0%9F%93%8BCreation%20Notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📋Creation Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/%F0%9F%94%8E%20FAQ/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔎 FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_5" id="__nav_2_1_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🐲 Drakonoid
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🐲 Drakonoid
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B2%20Drakonoid/%F0%9F%93%8C%20Drakonoid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Drakonoid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B2%20Drakonoid/%F0%9F%93%97%20Substance%20Painter%20Projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📗 Substance Painter Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B2%20Drakonoid/%F0%9F%93%A4%20Blender%20Export%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📤 Blender Export Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B2%20Drakonoid/%F0%9F%A5%A1%20Unity%20Import%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🥡 Unity Import Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B2%20Drakonoid/%E2%84%B9%EF%B8%8F%20Avatar%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ℹ️ Avatar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B2%20Drakonoid/%F0%9F%94%8E%20FAQ/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How can I have multiple custom Drakonoids in the same project?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B2%20Drakonoid/%F0%9F%AB%A7%20Poiyomi%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metallics and Specular
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_6" id="__nav_2_1_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔧 Gremlin
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔧 Gremlin
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%94%A7%20Gremlin/%F0%9F%93%8C%20Gremlin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Gremlin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%94%A7%20Gremlin/%F0%9F%A5%A1%20Unity%20Import%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🥡 Unity Import Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%94%A7%20Gremlin/%F0%9F%AB%A7%20Poiyomi%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🫧 Poiyomi Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%94%A7%20Gremlin/%E2%84%B9%EF%B8%8F%20Avatar%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ℹ️ Avatar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_7" id="__nav_2_1_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🐱 Tasque Manager
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🐱 Tasque Manager
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B1%20Tasque%20Manager/%E2%84%B9%EF%B8%8F%20Avatar%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ℹ️ Avatar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%B1%20Tasque%20Manager/%F0%9F%93%8C%20Tasque%20Manager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Tasque Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_8" id="__nav_2_1_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🦈 Sharkonoid
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🦈 Sharkonoid
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A6%88%20Sharkonoid/%F0%9F%93%8C%20Sharkonoid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Sharkonoid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A6%88%20Sharkonoid/%F0%9F%93%97%20Substance%20Painter%20Projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📗 Substance Painter Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A6%88%20Sharkonoid/%F0%9F%93%A4%20Blender%20Export%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📤 Blender Export Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A6%88%20Sharkonoid/%F0%9F%A5%A1%20Unity%20Import%20Process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🥡 Unity Import Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A6%88%20Sharkonoid/%E2%84%B9%EF%B8%8F%20Avatar%20Features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ℹ️ Avatar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_9" id="__nav_2_1_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🥷 Toastacuga
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🥷 Toastacuga
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A5%B7%20Toastacuga/%F0%9F%93%8C%20Toastacuga/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📌 Toastacuga
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A5%B7%20Toastacuga/%F0%9F%93%97%20Substance%20Painter%20Project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📗 Substance Painter Project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%A5%B7%20Toastacuga/%F0%9F%93%8BCreation%20Notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📋Creation Notes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🎓 Avatar Creation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🎓 Avatar Creation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%8E%93%20Avatar%20Creation/Twist%20Bones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Twist Bones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%8E%93%20Avatar%20Creation/Corrective%20Blendshapes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corrective Blendshapes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%8E%93%20Avatar%20Creation/Face%20Tracking%20Blendshapes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Face Tracking Blendshapes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%F0%9F%8E%93%20Avatar%20Creation/Creating%20a%20customization%20menu%20in%20Blender/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creating a customization menu in Blender
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🍞 Welcome to TDR Docs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#fill-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fill Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paint-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paint Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#filter-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Filter Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generator-layer-effect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generator Layer Effect
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    🍞 Welcome to TDR Docs
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../%F0%9F%93%93%20Unity/%F0%9F%9F%A5%20Unity%20And%20VCC%20Setup/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    📔 Software Documentation
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../%F0%9F%8C%B1%20Substance%20Painter%20Basics/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    📗 Substance Painter
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p>If you're here, you most likely already know how to use fill layers and masks, but you may be unfamiliar with some of the more advanced features in the software. I'll go over the ones I use most for my avatars.</p>
+<h1 id="layer-effects">Layer Effects<a class="headerlink" href="#layer-effects" title="Permanent link">&para;</a></h1>
+<p>A fill layer or mask can have layered effects applied to them. They will appear as such when clicking a mask or fill layer:</p>
+<p><img alt="Substance_LayerEffects.png" src="../Static/Substance_LayerEffects.png" /></p>
+<div class="admonition tip">
+<p class="admonition-title">Important</p>
+<p>Be careful not to confuse Fill Layers and Paint Layers with Fill layer EFFECT and Paint layer EFFECT. </p>
+</div>
+<p>This feature allows more granular control over the fill layer or mask and o<strong>nly appears when the fill layer or mask is selected</strong>. Here are 2 important ones:</p>
+<h2 id="fill-layer-effect">Fill Layer Effect<a class="headerlink" href="#fill-layer-effect" title="Permanent link">&para;</a></h2>
+<p>These have a paint bucket icon. It allows users to add a texture to control the mask, or to overlap multiple textures within that mask.</p>
+<p>In some of my avatars, On the markings mask, you'll notice these fill layer effects are sometimes alternate markings which can be turned on or off if desired with the eye icon.</p>
+<h2 id="paint-layer-effect">Paint Layer Effect<a class="headerlink" href="#paint-layer-effect" title="Permanent link">&para;</a></h2>
+<p>Instead of being restricted to painting on the mask itself and having only one flat layer, these allow you to use multiple separate paint-able layers within the same mask. If you want to make changes to a mask but are too scared to mess it up, use a paint layer effect to make changes that are non-destructive and easily removable.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Paint Layer effects will take priority over the main mask.</p>
+</div>
+<p>To create your own paint layer on a mask, right click the mask and click "Add paint"</p>
+<table>
+<thead>
+<tr>
+<th>Add Paint Layer Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="Proto_Substance_PaintLayerCustom.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_PaintLayerCustom.png" /></td>
+</tr>
+</tbody>
+</table>
+<h2 id="filter-layer-effect">Filter Layer Effect<a class="headerlink" href="#filter-layer-effect" title="Permanent link">&para;</a></h2>
+<p>Filter layer effects contain a lot of options relating to adjustments to color or brightness.</p>
+<h2 id="generator-layer-effect">Generator Layer Effect<a class="headerlink" href="#generator-layer-effect" title="Permanent link">&para;</a></h2>
+<p>Generators can create gradients in 3D space, and often use the baked masks of the model to create procedural effects.</p>
+<h1 id="colors-and-shadinglighting-layers">Colors and shading/lighting layers<a class="headerlink" href="#colors-and-shadinglighting-layers" title="Permanent link">&para;</a></h1>
+<p>Remember that changing the base color might make the shading or lighting too bright or too dark. Your textures will end up looking much better if you also tweak the shading and lighting layers to match your own colors!</p>
+<p><img alt="Substance_PaintedLightAndShadow.png" src="../Static/Substance_PaintedLightAndShadow.png" /></p>
+<p>It makes a world of difference! Experiment and have fun!</p>
+<table>
+<thead>
+<tr>
+<th>White</th>
+<th>Light Pink</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="Proto_Substance_BaseColorShadingWrong.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_BaseColorShadingWrong.png" /></td>
+<td><img alt="Proto_Substance_BaseColorShadingRight.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_BaseColorShadingRight.png" /></td>
+</tr>
+<tr>
+<td><img alt="Proto_Substance_ShadingWrong.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_ShadingWrong.png" /></td>
+<td><img alt="Proto_Substance_ShadingRight.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_ShadingRight.png" /></td>
+</tr>
+</tbody>
+</table>
+<p>In later projects, (Gouganoid, Dragoonoid) I attempted to somewhat automate this process using anchors, and it may be confusing to those unfamiliar with this function, so I'll briefly go over it.</p>
+<h1 id="anchors">Anchors<a class="headerlink" href="#anchors" title="Permanent link">&para;</a></h1>
+<p>Anchors allow you to link a mask or a fill layer somewhere else on the material, and anything using that anchor will update automatically with it.</p>
+<details class="admonition note">
+<summary>Note on anchor usage</summary>
+<p>You can't use an anchor for a layer if it is located underneath the anchor you created in the layer stack. The layer where it is used needs to be above where the anchor was created.
+<img alt="Substance_AnchorNote1.png" src="../Static/Substance_AnchorNote1.png" /></p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>When creating an anchor on a fill layer or a mask, it usually needs to be above everything, anything above it won't be transferred to the places where that anchor is used.
+<img alt="Substance_AnchorNote2.png" src="../Static/Substance_AnchorNote2.png" /></p>
+</div>
+</details>
+<p>When an anchor is used, it will often be inside a masks' fill layer effect.
+In this example, the anchor on the belly's mask is copied in real time to the fill layer effect inside the L_Belly mask. </p>
+<p><img alt="Substance_AnchorExample1.png" src="../Static/Substance_AnchorExample1.png" /></p>
+<p>When an anchor is used for a Fill layer, it will control that fill layer's channels. For my projects, It is often located directly on the fill layer properties' Base color section, as opposed to a fill layer effect.</p>
+<p>In this next example, the Anchor on the belly's fill layer controls the base color for S_Belly.</p>
+<p><img alt="Substance_AnchorExample2.png" src="../Static/Substance_AnchorExample2.png" /></p>
+<h1 id="new-shading-and-lighting-setup">New Shading and Lighting setup<a class="headerlink" href="#new-shading-and-lighting-setup" title="Permanent link">&para;</a></h1>
+<p>In my more recent projects, I've completely changed my approach to shading and lighting layers. My previous method used 2 colors: one for lighting, and one for shading.
+Here's some visual examples for different shading setups.</p>
+<table>
+<thead>
+<tr>
+<th>Example Image</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.</td>
+<td>Black for Shading, White for Lighting</td>
+</tr>
+<tr>
+<td><img alt="Substance_ShadingBlackWhite.png" src="../Static/Substance_ShadingBlackWhite.png" /></td>
+<td>While it doesn't cause many issues, this method looks a bit cold and lifeless.</td>
+</tr>
+<tr>
+<td>2.</td>
+<td>My old shading setup</td>
+</tr>
+<tr>
+<td><img alt="Substance_ShadingOneColor.png" src="../Static/Substance_ShadingOneColor.png" /></td>
+<td><br>While it can give more interesting results, issues become apparent. <br>Bright colors are more sensitive to the shading's color, and darker colors are sensitive to lighting color.</td>
+</tr>
+<tr>
+<td>3.</td>
+<td>My new shading setup</td>
+</tr>
+<tr>
+<td><img alt="Substance_ShadingNewMethod.png" src="../Static/Substance_ShadingNewMethod.png" /></td>
+<td><br>The ideal result, we have individual control over each color's shading and lighting colors. Requires a bit more work.</td>
+</tr>
+</tbody>
+</table>
+<p>This newer method involves having a copy of every color used in the project placed inside both the Shading and Lighting folder, and having the originals control both the masks and the color. The shading/lighting itself is applied using the folder's mask. You'll find these layers usually near the top of the layer stack.</p>
+<p>This allows precise control of the shading/lighting color and intensity for each color layer in the project, and in theory, will automatically change with any modification you make to the layers outside of the shading and lighting layers.</p>
+<p>Fill layers in the shading/lighting folders have an HSV filter effect that allows modifying their color even if it's being controlled by the original.</p>
+<p>In other words, changing the original colors or masks should automatically change the lighting and shading layers for you. </p>
+<p>That being said, it might still look wrong in certain situations. If it does, feel free to modify the HSV filters under the specific color giving you trouble in the Shading and Lighting folders.</p>
+<p><img alt="Substance_HSV_Filter.png" src="../Static/Substance_HSV_Filter.png" /></p>
+<p><img alt="Substance_HSV_Filter2.png" src="../Static/Substance_HSV_Filter2.png" /></p>
+<p>You can also remove the filter and anchor in order to use Substance's color selector.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>When adding a new fill layer underneath the Shading and Lighting folders, you'll notice that the color for that layer might look wrong. This stroke is meant to be pure black.
+<img alt="Substance_StrokeColorWrong.png" src="../Static/Substance_StrokeColorWrong.png" />
+You'll need to create the matching shading and lighting layers in the respective folders. 
+Alternatively, put the fill layer above the shading and lighting layers, but keep in mind it won't get shading.</p>
+<p>Also note that you can just create your own markings using the existing Markings layer. Use a paint layer effect and make sure it is located below the anchor! </p>
+</div>
+<h1 id="emissions">Emissions<a class="headerlink" href="#emissions" title="Permanent link">&para;</a></h1>
+<p>Emissions are commonly used to make a “glow” effect. When making an emission layer, most people would pick the color they want the glow to be, <strong>but that would make an emission MAP, not an emission MASK.</strong></p>
+<p>An emission MASK can be separated into 4 channels, Red, Green, Blue and Alpha.</p>
+<p>Instead of being used to tell what color the emission will be, the emission color is used to separate each channel into their own emission “zones” that can be controlled individually using only one map. </p>
+<div class="admonition failure">
+<p class="admonition-title">The color of each channel will be controlled in UNITY. </p>
+<p>In other words, if an emission channel is already included, <strong>DON’T CHANGE THE COLOR OF IT IN SUBSTANCE PAINTER.</strong></p>
+</div>
+<p><img alt="Substance_EmissionsRGBA_Nulliform.png" src="../Static/Substance_EmissionsRGBA_Nulliform.png" /></p>
+<p>Again, use red, green, blue and alpha for different areas that you want emissions for, don't just choose the color your want it to glow. You can change the color of emissions later in Unity.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The default emission channel in Substance Painter does not include an alpha channel, but this can be fixed by adding your own user channel and having a custom setup for your exporter that adds that alpha channel to the Emission map.</p>
+</div>
+<h1 id="instanced-layers">Instanced layers<a class="headerlink" href="#instanced-layers" title="Permanent link">&para;</a></h1>
+<p><img alt="Proto_Substance_Instanced1.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_Instanced1.png" />
+<img alt="Proto_Substance_Instanced2.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_Instanced2.png" /></p>
+<p>Instanced layers are layers that span across multiple materials. The downside is that only the original instance of that layer is editable. Keep that in mind when trying to modify a layer that is using this feature, such as the hair on the Protonoid.</p>
+<p><img alt="Proto_Substance_Instanced3.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_Instanced3.png" /></p>
+<h1 id="udim-workflow">UDIM Workflow<a class="headerlink" href="#udim-workflow" title="Permanent link">&para;</a></h1>
+<p>Having the head and body separate is pretty common in games, and allows for more resolution on important parts like the head while allowing for a smaller file size, but this workflow usually means having 2 separate materials.</p>
+<p>Normally, we can't paint across materials, but having a UDIM workflow means each UV tile gets a different texture assigned to it, which means we can work on multiple different textures within the same material.</p>
+<p>Because the textures are exported for each tile, we can assign them to separate materials in Unity without having to paint on 2 different materials in Substance Painter.</p>
+<p><img alt="Proto_Substance_UDIM.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_UDIM.png" /></p>
+<p>UDIMs assign a number to each UV tile (1001, 1002, 1003, etc.) these numbers will be appended to the texture file on export.</p>
+<p>UDIM workflows also prevent the photoshop export function from working. This means every mask and color has to be exported manually, and frankly takes a lot of time to recreate, which is why a photoshop file is not always present in some of my projects.</p>
+<h1 id="stacked-islands-outside-the-main-uv-tile">Stacked Islands Outside the Main UV Tile<a class="headerlink" href="#stacked-islands-outside-the-main-uv-tile" title="Permanent link">&para;</a></h1>
+<p><img alt="Proto_Substance_StackedIslands.png" src="../../../%F0%9F%93%91%20Avatar%20Documentation/%F0%9F%91%A5%20Avatar%20Bases/%F0%9F%90%BA%20Protonoid/Static/Proto_Substance_StackedIslands.png" /></p>
+<p>In rare scenarios, you might notice not being able to paint on certain parts. To save on UV space, multiple similar islands were stacked on the same UV area. 
+If it can’t be painted on, it might be because the UV island for that mesh is outside of the main UV tile. It is set up this way because Substance REALLY doesn’t like when multiple UVs are stacked when baking. Having only one “real” UV island allows it to bake properly. 
+This issue only applies to projects that weren't set up using a UDIM workflow.</p>
+<p>UVs will repeat like a grid (Unless working with UDIMs), so having them moved 1 UV tile over will still let you “preview” what it’ll look like. In this example, this isolated segment can be painted on, but the ones that are merged on the left can't be painted on.</p>
+<h1 id="export-settings">Export settings<a class="headerlink" href="#export-settings" title="Permanent link">&para;</a></h1>
+<p>Once you’re happy with your texture work, click File&gt;"Export Textures". Use the Output template that should be there by default to export your textures, and choose a folder to export to. </p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If no "cached" preset is present, your Substance Painter version might be too recent to interpret it correctly. If this happens, refer to each model's guide in order to recreate the export setting required.</p>
+</div>
+<h1 id="export-preset">Export Preset<a class="headerlink" href="#export-preset" title="Permanent link">&para;</a></h1>
+<h2 id="creating-a-new-export-preset">Creating a New Export Preset<a class="headerlink" href="#creating-a-new-export-preset" title="Permanent link">&para;</a></h2>
+<p>Navigate to File&gt;Export textures then click "Output Templates"
+<img alt="Substance_OutputTemplate.png" src="../Static/Substance_OutputTemplate.png" /></p>
+<p>Then Click the Plus sign to create a new one.
+<img alt="Substance_CreateNewTemplate.png" src="../Static/Substance_CreateNewTemplate.png" /></p>
+<p>Name it something that matches the model.
+<img alt="Substance_NewPreset.png" src="../Static/Substance_NewPreset.png" /></p>
+<h2 id="output-maps-and-channels">Output Maps and Channels<a class="headerlink" href="#output-maps-and-channels" title="Permanent link">&para;</a></h2>
+<p>Clicking one of the options next to "Create:" will give you different ways to export a texture.
+<img alt="Substance_TemplateMapTypes.png" src="../Static/Substance_TemplateMapTypes.png" /></p>
+<p>These refer to the texture channels and how they are arranged within the texture. A texture has 4 channels: Red, Green, Blue and Alpha. </p>
+<p>sRGB8, as you can tell from the name, includes RGB channels in one place, which is what allows us to pick a specific color rather than just black and white. </p>
+<p>Almost everything else that isn't RGB will be using "L8", and uses grayscale values between black and white. A channel will say which setting it uses under the "texture set settings" tab.
+<img alt="Substance_ChannelsExplain.png" src="../Static/Substance_ChannelsExplain.png" /></p>
+<p>As an example, If you want to export the color of your texture, it's generally RGB+A, because the color channel is sRGB8, and opacity can be appended to the alpha channel using the grayscale value of the opacity channel.</p>
+<p>In the vast majority of cases, we'll only need RGB+A and R+G+B+A.</p>
+<h2 id="assigning-texture-channels">Assigning Texture channels<a class="headerlink" href="#assigning-texture-channels" title="Permanent link">&para;</a></h2>
+<p>You can drag and drop any input map, mesh map or converted map into a channel. 
+Doing so will open a menu that lets you select which channel of the map will be used.
+<img alt="Substance_ExportDragDrop.webp" src="../Static/Substance_ExportDragDrop.webp" /></p>
+<p>Because we are mostly only working with sRGB and L8, that means dragging in a map that uses sRGB will require you to select "RGB channels", and anything else will use "Gray Channel".</p>
+<p>You can tell which map a channel is using from the color of the square that shows up when slotted, which will match between the channel and the map.</p>
+<p><img alt="Substance_TemplateColor.png" src="../Static/Substance_TemplateColor.png" /></p>
+<p>You can also tell which channel from that map is being used by the line underneath the letters in the channel. Keep this in mind when trying to recreate a template. For the sake of showing them all off, I've laid them out side by side in the example below.
+<img alt="Substance_InputType.png" src="../Static/Substance_InputType.png" /></p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Just because the output channel of the map is red does NOT meant you need to use the red channel of the input map. In the vast majority of cases, you'll be using the gray channel of an input map and slotting it in a R,G,B or A texture slot of an output map.</p>
+</div>
+<h2 id="texture-name">Texture Name<a class="headerlink" href="#texture-name" title="Permanent link">&para;</a></h2>
+<p>When looking at an export template, make sure it matches the name correctly. It is case sensitive!
+<img alt="Substance_OutputMapsNames.png" src="../Static/Substance_OutputMapsNames.png" /></p>
+<hr />
+<p>With this, you should be able to recreate an export preset whenever I provide a picture of it. Some of the colors are sometimes a little similar, so I often provide additional info to help.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Toastador 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["search.suggest", "search.highlighting", "navigation.instant", "navigation.instant.prefetch", "navigation.instant.progress", "navigation.instant.preview", "navigation.tabs", "navigation.path"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

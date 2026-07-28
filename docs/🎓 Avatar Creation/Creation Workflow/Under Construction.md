@@ -1,0 +1,2 @@
+This section will eventually cover my workflow when creating avatars. It is intended for people trying to create their own, in a way that aims to prevent some of the pitfalls involved during avatar creation. 
+I want to go in depth to explain the reasoning behind all the small decisions that make up the avatar creation process, and hopefully end up with something comprehensive to follow.
