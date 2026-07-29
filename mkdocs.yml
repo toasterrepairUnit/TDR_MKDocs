@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
 site_name: TDR Docs
-site_url: https://mydomain.org/mysite
+site_url: https://toasterrepairunit.github.io
 site_description: Documentation for Toastador's avatars
 site_author: Toastador
 copyright: Toastador 2026
