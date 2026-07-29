@@ -59,20 +59,20 @@ You need to save the FBX somewhere outside of your Unity project for the moment.
 ![[Proto_Blender_Export_Settings.png]]
 
 >[!note]- Export settings Explained (Optional)
-
+>
 We need to make sure that only Selected Objects (or what’s visible) are exported, otherwise the entire project, including the substance setup, will be exported. We don’t want that to happen. Make sure it is CHECKED
-
+>
 We want the “Apply Scalings” option to be FBX Units scale, because otherwise, Unity will interpret scaling wrong, and you will end up with a grotesque stick figure.
-
+>
 We want “Apply modifiers” UNCHECKED, because I used mask modifiers in the project to make certain vertices invisible using the customize menu, which allows things to be hidden without toggling their viewport visibility, and exporting with apply modifiers on will delete those vertices, which aren’t supposed to be deleted.
-
+>
 We want to export with only Deform Bones CHECKED, because some options like hair and ears have unique sets of bones that are useless depending on what you chose and will only make your avatar unoptimized. I have used drivers to automatically set the deform value to “off” on bones that are not needed for your chosen options. they will be discarded on export thanks to this option.
-
+>
 Leaf bones add extra bones at the end of each chain of bones. This is normally used to get the endpoint position of a bone, as Unity can only tell where a bone starts. This is not needed and would create unnecessary bones that will hinder performance. leave it UNCHECKED
-
+>
 I have created all visemes and poses for the bones using animations in blender, in case I needed to access them later. Having “Bake Animation” on would export these animations. These are not needed as the required animations are already in Unity. Exporting with this option active might pose your avatar in an undesired way on export, and will take significantly longer to export. Leave it UNCHECKED.
 
 ---
 
->[!tldr] Importing your custom Protonoid to Unity
+>[!success] Importing your custom Protonoid to Unity
 >Once you've exported from blender, continue to [[📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/🥡 Unity Import Process|Importing your custom Protonoid into Unity]]

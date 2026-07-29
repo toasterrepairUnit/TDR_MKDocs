@@ -1,6 +1,7 @@
 ---
 weight: 0
 ---
+This is the FAQ section.
 # How can I have multiple custom Drakonoids in the same project?
 
 Unfortunately, the process is a little more complicated than I’d like for someone who’s newer to Unity, but it is possible. You need a fresh project, or at least the dynamic bones you need have to be intact. First, export the model from blender, with the same export settings I explained in the guide, except you’ll export with “only deform bones” unchecked, and put it in your Drakonoid project’s FBX folder under a unique name. In this example, I named it “TDR_DrakonoidCustom1.

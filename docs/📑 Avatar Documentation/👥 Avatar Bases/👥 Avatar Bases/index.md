@@ -4,7 +4,7 @@ empty: false
 title: Intro
 retitled: true
 ---
-![[Video Wall.png]]
+![[AvatarDocumentation_Splash.png]]
 In this page, you'll find documentation on all my avatar bases. Select a folder on the left to browse the documentation for that avatar.
 
 ---

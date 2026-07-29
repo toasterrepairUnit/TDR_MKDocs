@@ -76,5 +76,5 @@ Once you’ve got all your textures exported, you can import them into Unity. Th
 ---
 
 
->[!tldr] Next
->Continue to the [[📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/🫧 Poiyomi Features]] section.
+>[!success]
+>Continue to the [[📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/🫧 Poiyomi Features|🫧 Poiyomi Features]] section.

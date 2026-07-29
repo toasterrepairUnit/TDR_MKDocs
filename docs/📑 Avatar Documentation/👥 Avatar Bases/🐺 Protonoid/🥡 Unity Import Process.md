@@ -63,5 +63,5 @@ Here, you can change the numerical value or check which option you want on by de
 
 That should be it! That is, unless you want custom textures.
 
->[!tldr] Texturing your Protonoid
->Continue to [[📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📗 Substance Painter Projects]]
+>[!success] Texturing your Protonoid
+>Continue to [[📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📗 Substance Painter Projects|📗 Substance Painter Projects]]

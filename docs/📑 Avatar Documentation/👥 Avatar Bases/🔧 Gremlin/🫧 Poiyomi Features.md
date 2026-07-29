@@ -1,5 +1,5 @@
 ---
-weight: 8
+weight: 7
 ---
 Here, I'll write notes Relevant to Poiyomi on the model.
 # Rim Lighting

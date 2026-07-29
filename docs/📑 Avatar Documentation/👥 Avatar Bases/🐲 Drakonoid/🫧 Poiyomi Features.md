@@ -1,10 +1,12 @@
+This section touches on the Poiyomi features used and how to modify them.
 # Metallics and Specular
 If you created your own export template in Substance Painter and used it in the previous section, you may need to click the three dots in the top right and click "reset", then check the "Reflections & Specular" checkmark so that it's enabled and right click to the left of "Packed maps" and click reset on this one also. Then, drag and drop the maskmap texture you exported. Bring the metallic slider up to 1.
 
 The difference between this texture and the old texture is that the old texture would only have specular show up on the brighter areas, which was not entirely intended.
 
 ![[Drakonoid_ReflectionSpecular.png]]
->[!info]- # Reflections & Specular (old)
+
+>[!info]- Reflections & Specular (old)
 ![[Drakonoid_OldReflectionSpecular.png]]
 >
 Assuming you exported your own MetallicSmoothness and Specular maps, here’s how to set them up. Poiyomi uses a very specific setup. Put the MetallicSmoothness map in the first 3 slots. The first will use the black and white value (max), which determines how metallic something is. The second will use the Alpha value (A), or transparency, to determine how smooth something looks. The “Reflection” map is how much the cubemap will appear in smooth parts. It makes sense to me to use the same value as Roughness for it. Once you’re done, click “confirm merge” to merge all the maps into one, which will help bring the file size of the textures down drastically. Handy!

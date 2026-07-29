@@ -3,13 +3,11 @@ weight: 6
 ---
 ![[Dragoo_Splash.png]]
 
->[!note] Note
->If you're unfamiliar with the process of uploading avatars, head over to the [[🟥 Unity And VCC Setup]] section!
+---
 
 >[!note]
->For info on customizing the model in Blender, head to the [[📀 Blender Customization]] section
-
->[!note]
->If you're unfamiliar with using Substance Painter, head to the [[🌱 Substance Painter Basics]] section.
-
-
+>Head over to the [[🟥 Unity And VCC Setup]] section for basics on using Unity for VRC.
+>
+>Head to the [[📀 Blender Customization]] section for info on how to customize this model in Blender.
+>
+>Head to the [[🌱 Substance Painter Basics]] section for basics on using Substance Painter.
