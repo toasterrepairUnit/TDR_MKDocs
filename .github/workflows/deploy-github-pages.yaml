@@ -30,6 +30,7 @@ jobs:
             mkdocs-material-extensions \
             mkdocs-nav-weight \
             mkdocs-obsidian-bridge \
+            mkdocs-material[imaging] \
             obsidian-callouts \
             obsidian-media
       - run: mkdocs gh-deploy --config-file mkdocs.yml --force
