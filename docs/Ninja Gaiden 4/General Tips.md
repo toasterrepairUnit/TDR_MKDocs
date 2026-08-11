@@ -9,7 +9,7 @@ note that some things will need to be unlocked. not everything listed is accessi
 - Heals you by a very small amount. seems to recover temporary damage at a greater ratio.
 - Weaker enemies will drop smaller amounts of essence, and strong enemies will drop more potent orbs, but luck can play a part in the size.
 ## Karma
-- Basically arcade style points. In older games, is sometimes tied to currency.
+- Basically arcade style points. In older games, is sometimes tied to currency. Probably tied to your rating in NG4 but it doesn't really matter.
 ## Permanent/Temporary Damage
 - 2 types of damage exist, temporary (red bar) and permanent (similar to monster hunter) (NG2 and up)
 - Ranged enemies will do temporary damage, which you can recover by dealing damage (NG4 only) or collecting essence, or waiting.
