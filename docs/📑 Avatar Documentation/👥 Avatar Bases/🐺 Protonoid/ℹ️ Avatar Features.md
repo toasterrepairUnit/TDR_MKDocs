@@ -1,6 +1,8 @@
 ---
 weight: 1
 ---
+>[!info]
+>This section talks about the various systems or interactions that are part of the avatar, and includes information about how they function.
 ## Face tracking (V1)
 
 A face tracking version of the model is provided in the Unity file, though it’s hidden by default since it gets selected by default instead of the HSV version. It uses Jerry’s Templates with Unified Expressions, but shouldn’t require any setup, as all the files should already be set up to function by default. If any issues arise, simply download [Jerry’s templates](https://www.google.com/url?q=https://adjerry91.github.io/VRCFaceTracking-Templates/&sa=D&source=editors&ust=1773168855222847&usg=AOvVaw3pm8JEVde46q9fJhH1QEft). No additional setup should be required.

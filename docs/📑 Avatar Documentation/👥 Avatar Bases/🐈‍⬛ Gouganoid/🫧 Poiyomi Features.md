@@ -65,3 +65,6 @@ It’s unlikely that you’ll have to mess with these for this project, but I’
 In Poiyomi, each tile has 2 numbers: one for the row and one for the column. Bottom left, or “body”, is 0,0. “Head” is 0,1, “Wings” is 1,0, and so on. Here’s a bit of a visual on what the toggles look like:
 
 ![[Gouga_UVtile2.png]]
+
+>[!success]
+>For more info about this avatar's features, you can move to [[📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/ℹ️ Avatar Features|ℹ️ Avatar Features]]

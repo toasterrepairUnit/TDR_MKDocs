@@ -1,6 +1,8 @@
 ---
 weight: 0
 ---
+>[!info]
+>This section has random notes about the creation process for the avatar and what I learned while making it.
 ## First Iteration
 This avatar was first created around 2021 as a personal project. The first iteration of the model was not made with VRChat in mind, and as such, I didn't give much thought to proportions. I was not happy with the way the model looked either, and remade it almost entirely from scratch.
 ## Second Iteration
@@ -61,14 +63,16 @@ Through experimenting a lot, I noticed that a single bone behaved much better fo
 There's also the issue of squish and stretch conflicting with the system I have for squishing breasts together. While stretch and squish is great, is also has some quirks, like how collisions will often cause the bone to squish or stretch completely due to a lack of friction. This meant that I had to make the system for squishing breasts together have priority over the stretch and squish one. 
 I would love for VRChat to add a friction value to prevent this, and to fix the massive jitter that occurs when moving around when the stretch and squish feature is active.
 
+# Masks vs Geonodes
+Something I noticed while making my previous bases is that performance when posing or animating in Blender was not good. I pinpointed the mask modifiers as the culprit, which is what was being used to hide specific parts of meshes. It drastically reduces framerate in the viewport, so I tried making an alternative using a geonodes setup. It's not perfect, it leaves artifacts on the surrounding normals when mesh is hidden, but it seems to perform much better.
 ## The PayProPocalypse
-Part of the reason for the amount of time it took to make this model and why I haven't released more nsfw assets is the war on NSFW by payment processors. 
+Part of the reason for the amount of time it took to make this model and why I haven't released more nsfw assets is the war on adult content by payment processors. 
 The landscape drastically changed for the worst in the past few years, and it made it very confusing to understand how one would go about selling nsfw assets anywhere. It would seem pretty much every storefront changed to prevent the sale of anything NSFW, going as far as removing the ability to purchase a model if a product even mentions the word "NSFW", regardless of whether or not the avatar itself is nsfw. 
 Emailing support for these platforms would often give conflicting and inaccurate information that would sometimes reflect the employee's own prejudice rather than any written rule from their platform.
 
-While it's obvious Gumroad will sweat at the mention of something as common as a breast size slider, It is still unclear what is and isn't allowed even on platforms like Jinxxy. They use the words "Adult", "Pornography" and "NSFW" in their guidelines, yet never clarifies what differentiates one term from another. Pornography isn't allowed on their platform AT ALL, but Adult content is allowed, except it cannot be NSFW. But it "mostly" applies to advertising, except if it doesn't? The "main purpose" of the product can't be sexual in nature? None of it makes any sense. I can only assume it is confusing on purpose with how vague it is.
+While Gumroad made it clear that it gasps in horror at the mere concept of a breast size slider, It is still unclear what is and isn't allowed even on platforms like Jinxxy. They use the words "Adult", "Pornography" and "NSFW" in their guidelines, yet never clarifies what differentiates one term from another. Pornography isn't allowed on their platform AT ALL, but Adult content is allowed, except it cannot be NSFW. But it "mostly" applies to advertising, except if it doesn't? The "main purpose" of the product can't be sexual in nature? None of it makes any sense. I can only assume it is confusing on purpose with how vague it is.
 
 When will these asinine and pointless restrictions end? I am a consenting adult who wants to sell completely legal products to other consenting adults. Get the fuck out of here with this crap.
 
 ## Conclusion
-I have learned a lot while making this model, but I have burnt myself out quite drastically in the process. I had initially thought that touching up this model would not take very long, but it ended up being the avatar that took me the longest to complete.
+I have learned a lot while making this model, but I have burnt myself out quite drastically in the process once again. I had initially thought that touching up this model would not take very long, which is very funny to think about in retrospect.

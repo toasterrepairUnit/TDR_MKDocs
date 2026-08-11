@@ -28,3 +28,6 @@ Another thing that might be wrong is the eye color. In order for the Eyes Hue sl
 ![[Drakonoid_DecalEyes.png]]
 
 And that’s about it! You should be able to replace the maps for the assorted material and the hair. Your Drakonoid should then have your own custom colors and flair!
+
+>[!success]
+>If you want a more in-depth explanation of the different avatar features used, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/ℹ️ Avatar Features|ℹ️ Avatar Features]]

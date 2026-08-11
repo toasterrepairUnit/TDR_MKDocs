@@ -1,8 +1,8 @@
 ---
 weight: 7
 ---
->[!note] Note
->If you're unfamiliar with the process of uploading avatars, head over to the [[🟥 Unity And VCC Setup]] section!
+>[!note]
+>This section assumes you've already made the Unity project and imported the [[📦 Prerequisite Packages]]. If you're new to using Unity for uploading avatars, follow the [[🟥 Unity And VCC Setup]].
 
 If you've made a custom texture, then aside from replacing every texture, you'll want to slot the emission mask in both of these
 

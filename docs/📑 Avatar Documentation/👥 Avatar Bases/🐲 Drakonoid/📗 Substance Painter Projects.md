@@ -49,6 +49,9 @@ With this, you should be able to change the color of any layer to your liking, a
 While the provided export setting would work, It requires extra setup in Unity. To export the needed textures, refer to this export template.
 
 ![[Drakonoid_SubstanceExportSettings.png]]
+
 Once you've created the export template, remember to use it when exporting!
 
 ---
+>[!success]
+>You can now move on to [[📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/🥡 Unity Import Process|🥡 Unity Import Process]]

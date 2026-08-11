@@ -1,6 +1,9 @@
 ---
 weight: 0
 ---
+>[!info]
+>This section has random notes about the creation process for the avatar and what I learned while making it.
+
 This avatar base was originally commissioned by Anthracite in February of 2020. They specifically wanted the base to become public so that there would be more Nargas in VRC. I'd like to think their wish was granted.
 
 I don't remember much about the creation, aside from the discussion about it with Anthracite.

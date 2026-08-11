@@ -32,7 +32,8 @@ For this example, we have Ears02, HairLong02 and Horns02, and Wings. This will b
 ---
 ## Joining the options with the Body mesh
 
-We need to combine all the options you’ve chosen into one “Body” mesh, with the exception of the Outfit, **which must remain its own separate mesh. This is EXTREMELY important.**
+>[!danger] This is EXTREMELY IMPORTANT
+We need to combine all the options you’ve chosen into one “Body” mesh, with the exception of the Outfit, which must remain its own separate mesh.
 
 Go back to Object mode, make sure nothing is selected by clicking in empty space. Select all the meshes that apply to your model while holding shift (if in the 3D view) or CTRL (if in hierarchy); Ears, Hair, Tail tip, Horns, Whiskers, Plates, Crest, Chest Fluff, Wings. Do NOT select the Outfit or the Armature/Bones. You can undo a selection with CTRL+Z. If you’ve got chest fluff or plates, keep in mind it’ll be easier to select them in the hierarchy than in the viewport because the outfit might be hiding them.
 
@@ -69,10 +70,36 @@ Once that’s done, go to the top left and click File>Export>FBX.
 
 You need to save the FBX somewhere outside of your Unity project for the moment. Name it “TDR_DrakonoidCustom”. If you want to export it directly into the Unity project, make sure to replace “TDR_DrakonoidCustom” in Assets>TDR_Drakonoid>FBX.
 
-## Unmerging the Mesh in Blender
-While it's great that we have exported an optimized mesh in Unity, leaving the Blend File in this state is undesirable if you want to export with different options. 
+>[!Warning] Warning
+>you don’t need to remove the menu to export to any other platform! THE MENU AND ALL USELESS BONES ARE ALREADY DELETED ON EXPORT! Deleting the menu only makes it harder and more time consuming to work on the model!
 
-Either quit without saving or undo until before the merging process, and you should be good to go.
+>[!NOTE]
+> After exporting, you can go back to Blender to undo the previous merge actions. I would suggest not keeping it merged in case you want to add or remove things in the future.
+>[!Info]- Export settings Explained (Optional)
+
+If you’d like to know why these export settings matter and why I use them:
+
+>>[!note] Selected Objects 
+>>We need to make sure that only Selected Objects (or what’s visible) are exported, otherwise the entire project, including the substance setup, will be exported. We don’t want that to happen. Make sure it is CHECKED
+>
+>>[!note] Apply Scalings
+>>We want the “Apply Scalings” option to be FBX Units scale or FBX All, because otherwise, Unity will interpret 100 centimeters as 100 meters, or something along those lines. This setting ensures Unity gets the scale right.
+>
+>>[!note] Apply Modifiers
+>>“Apply modifiers” is situational. It’s usually a bad idea to have this enabled because certain modifiers can’t be applied with blendshapes, and you know what happens when you try to export with this setting on and with one of your meshes having a modifier that can’t be applied with blendshapes? All of your Blendshapes get deleted on export in order to apply the modifier. It’s pretty common for beginner avatar makers to run into this issue at some point.
+>>
+>>If the modifier can be applied with blendshapes, it might not give the result you want, for example: “apply modifiers” when a mask modifier is active will delete the mesh that’s currently being hidden by the mask modifier.
+>
+>>[!note] Deform Bones
+>>We want to export with only Deform Bones CHECKED, because some options on my avatars, like hair and ears, have unique sets of bones that are useless depending on what you chose and will only make your avatar unoptimized. I have used drivers to automatically set the deform value to “off” on bones that are not needed for your chosen options. These useless bones will be discarded on export thanks to this option. If you’re exporting avatars from other makers, you might want to consider unchecking this unless the maker specifies to check it.
+>
+>>[!note] Leaf Bones
+>>Leaf bones add extra bones at the end of each chain of bones. This is normally used to get the endpoint position of a bone, as Unity can only tell the position of the start of the bone, not where it ends. This is mostly useful in the context of Physbones, but it’s easy enough to manually add an end bone when needed. Nobody in their right mind should ever leave this on, as it tends to add hundreds of useless bones. This is not needed and would create unnecessary bones that will hinder performance. leave it UNCHECKED.
+>
+>>[!note] Bake Animation
+>>I have created all visemes and poses for the bones using animations in blender, in case I needed to access them later. Having “Bake Animation” on would export these animations. These are not needed as the required animations are already in Unity. Exporting with this option active might pose your avatar in an undesired way on export, and will take significantly longer to export. Leave it UNCHECKED.
 
 >[!success]
->You should be ready to move to [[📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/🥡 Unity Import Process|🥡 Unity Import Process]], or [[📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/📗 Substance Painter Projects|📗 Substance Painter Projects]].
+>To import into Unity, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/🥡 Unity Import Process|🥡 Unity Import Process]].
+>
+>For info on retexturing, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/📗 Substance Painter Projects|📗 Substance Painter Projects]].

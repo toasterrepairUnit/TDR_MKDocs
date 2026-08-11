@@ -4,7 +4,7 @@ weight: 5
 This guide was made before VRChat’s VRC Constraints. Whenever constraints are mentioned, use VRC Constraints instead. The process is the same!
 
 >[!warning]
->Twist bones can easily invert on arms at certain angles. Due to this, I will look for a similar alternative using aim constraints, which should be more reliable in theory, and will change this section when I can. You can still use this method on legs without any issue.
+>Twist bones can sometimes invert on arms at certain angles.
 
 Twist bones greatly improve deformation on bones like the thighs and forearm. They work by splitting the rotation across 2 bones. Normally, in 3D software, twist bones tend to be part of the same chain, like: Forearm>Twist Bone>Hand. In VRChat, we shouldn’t do this. Unity’s humanoid skeleton is sensitive to things interfering with the intended chain of bones.
 

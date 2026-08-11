@@ -64,3 +64,6 @@ You might also have messed with emission colors in substance. Please read the [[
 
 ## Most of the avatar disappeared!
 The materials may have been scrambled. try to reassign them and see if the issue is resolved!
+
+# The nulliform isn't working!
+The material may need to be updated. When importing the latest version of Poiyomi, the materials themselves may still be using older versions of the script. These older versions may have broken functions until they are updated to the latest version using this button:

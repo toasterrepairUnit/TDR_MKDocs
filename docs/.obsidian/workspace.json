@@ -4,67 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "b2b1e8e4a444b76b",
+        "id": "7e235b687c8795e3",
         "type": "tabs",
         "children": [
           {
-            "id": "179002ee0e934f4a",
+            "id": "f37440c77d9e226f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "59dce7a174e5786b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/📌 Toastacuga.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "📌 Toastacuga"
-            }
-          },
-          {
-            "id": "661a0705a2f7d42a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🥡 Unity Import Process.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🥡 Unity Import Process"
-            }
-          },
-          {
-            "id": "e03ac98fa2a90a4a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/📗 Substance Painter Projects.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "📗 Substance Painter Projects"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -84,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -226,46 +181,46 @@
       "bases:Create new base": false
     }
   },
-  "active": "e03ac98fa2a90a4a",
+  "active": "f37440c77d9e226f",
   "lastOpenFiles": [
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static/Pasted image 20260728194723.png",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🥡 Unity Import Process.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/ℹ️ Avatar Features.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🫧 Poiyomi Features.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/📗 Substance Painter Projects.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/📌 Gremlin.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🦈 Sharkonoid/📗 Substance Painter Projects.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static/Gremlin_UnitySplash.png",
-    "📑 Avatar Documentation/👥 Avatar Bases/👥 Avatar Bases/Static/AvatarDocumentation_Splash.png",
-    "📑 Avatar Documentation/👥 Avatar Bases/👥 Avatar Bases/index.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/📌 Dragoonoid.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🦈 Sharkonoid/📌 Sharkonoid.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/index.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐱 Tasque Manager/📌 Tasque Manager.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/📌 Toastacuga.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static/Toastacuga_Splash.jpg",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📌 Gouganoid Setup Guide.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/📌 Drakonoid.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📌 Protonoid Setup Guide.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📋Creation Notes.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📗 Substance Painter Projects.md",
+    "📔 Software Documentation/📘 Poiyomi/📚 Understanding Poiyomi.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/Proto_MergedWOutfit.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/Proto_MergedWArmor.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/💓 NSFW.md",
     "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/🥡 Unity Import Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📗 Substance Painter Projects.md",
     "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📤 Blender Export Process.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/🫧 Poiyomi Features.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/🔎 FAQ.md",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐱 Tasque Manager/ℹ️ Avatar Features.md",
-    "🎓 Avatar Creation/Creation Workflow/Under Construction.md",
-    "index.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/Proto_SelectMerge.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/📌 Protonoid Setup Guide.md",
+    "🎓 Avatar Creation/Tutorials/Face Tracking Blendshapes.md",
+    "🎓 Avatar Creation/Tutorials/Animating Physbone Values.md",
+    "🎓 Avatar Creation/Tutorials/Motion-Based Physbone.md",
+    "🎓 Avatar Creation/Tutorials/Twist Bones.md",
+    "🎓 Avatar Creation/Tutorials/Creating a customization menu in Blender.md",
     "🎓 Avatar Creation/Tutorials/Corrective Blendshapes.md",
+    "🎓 Avatar Creation/Tutorials/Unity",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/🔎 FAQ.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/Pasted image 20260809161544.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/🫧 Poiyomi Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/Pasted image 20260808192441.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/Pasted image 20260808184028.png",
+    "🎓 Avatar Creation/Creation Workflow/Under Construction.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🔎 FAQ.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/📗 Substance Painter Projects.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/🥡 Unity Import Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🥡 Unity Import Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📤 Blender Export Process.md",
+    "📔 Software Documentation/📓 Unity/🟧 Unity Project Setup.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/Static/Pasted image 20260803175334.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/Static/Pasted image 20260803175058.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📗 Substance Painter Projects.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/📗 Substance Painter Projects.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/📤 Blender Export Process.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/🫧 Poiyomi Features.md",
+    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/Proto_Concept.png",
+    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static/Pasted image 20260728194723.png",
     "🎓 Avatar Creation/Creation Workflow",
     "🎓 Avatar Creation/Tutorials",
-    "📔 Software Documentation/📓 Unity/Static/Unity_PipelineManager.png",
-    "📔 Software Documentation/📓 Unity/Static/Unity_AvatarID.png",
-    "📔 Software Documentation/📓 Unity/Static/Unity_Android.png",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static/Gremlin_RimLighting2.png",
-    "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static/Gremlin_RimLighting.png",
-    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static/Toastacuga_Sketch3.png",
-    "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static/Toastacuga_Sketch2.png",
     "📑 Avatar Documentation/👥 Avatar Bases/🥷 Toastacuga/Static",
     "📑 Avatar Documentation/👥 Avatar Bases/👥 Avatar Bases/Static",
     "📑 Avatar Documentation/👥 Avatar Bases/👥 Avatar Bases",
@@ -273,7 +228,6 @@
     "📑 Avatar Documentation/👥 Avatar Bases/🔧 Gremlin/Static",
     "📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/Static",
     "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/libQt6Core.so.6.5.8",
-    "📑 Avatar Documentation/👥 Avatar Bases/🐺 Protonoid/Static/libQt6Core.so.6",
     "Untitled.canvas"
   ]
 }

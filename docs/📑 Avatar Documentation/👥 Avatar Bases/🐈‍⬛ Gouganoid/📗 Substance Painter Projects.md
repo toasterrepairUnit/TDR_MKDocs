@@ -42,6 +42,7 @@ Once you’re happy with your texture work, Use the "Poiyomi (From cache)" outpu
 ![[Gouga_CheckExport.png]]
 
 ![[Gouga_ExportTextures.png]]
+
 >[!note]
 >Later versions of Substance Painter do not interpret old export settings correctly. If the "From cache" section is missing, You will have to create your own using the information below.
 
@@ -58,8 +59,6 @@ User7= Mesh Thickness
 When recreating the template, you will have to drag and drop input maps to the correct slots. Substance will then let you select which channel of that map you want to use. If it involves color, you'll select "RGB channels". for everything else, use "gray channel". 
 
 you can tell which is which with the small horizontal bar within each slot. That bar will be red, green and blue when "RGB channels" is selected, and gray when "gray channel" is selected.
-# Replacing custom textures in Unity
 
-Once you’ve got all your textures exported, you can import them into Unity. The simplest way to do it would be to replace them in explorer like we did with the FBX, as there are specific import settings associated with each file that would be missing if we used a new texture. Each material’s textures are separated in their own folders in TDR_Gouganoid>Textures.
-
-![[Gouga_OverwriteTextures.png]]
+>[!success]
+>You can now move on to [[📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🥡 Unity Import Process|🥡 Unity Import Process]]

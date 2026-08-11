@@ -8,6 +8,8 @@ A lot of people use Poiyomi for their avatar bases, me included. In this section
 >[!note]
 >Poiyomi has its own detailed [documentation website](https://www.poiyomi.com/intro) that explains every feature! I will often link to it to prevent unnecessary work. In most cases, you can learn what every feature does just by reading the documentation.
 
+>[!Danger]
+>If using the latest version of Poiyomi, certain features on the shader may be broken until the material itself is updated to the latest version of Poiyomi.
 ## The Basics
 ### Locking/Unlocking materials
 

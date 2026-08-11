@@ -1,6 +1,10 @@
 ---
 weight: 7
 ---
+>[!note]
+>This section assumes you've already made the Unity project, imported the [[📦 Prerequisite Packages]] and opened the scene. If you're new to using Unity for uploading avatars, follow the [[🟥 Unity And VCC Setup]]
+
+
 The Drakonoid was made while I was still figuring a few things out. I have rewritten a few things that hopefully will make it easier to work with.
 ## Importing custom textures to Unity
 
@@ -92,6 +96,12 @@ While we’re at it, make sure the eye bones are also assigned. You can click th
 Not quite blendshape related, but make sure the Outfit is hidden by selecting it in the hierarchy and clicking the checkmark at the very top. Having it on in unity means that you won’t be able to toggle it off in-game, and clipping will occur.
 
 ---
-
 # Replacing the Custom FBX With Different Options
-You might want to try a different hairstyle or body mesh at some point. To do so, simply reimport the Unity Package and overwrite just the scene and Custom FBX. You should then be able to overwrite it again with the FBX you exported from Blender again. Just keep in mind you'll probably have to follow this guide from the top again.
+You might want to try a different hairstyle or body mesh at some point. To do so, simply reimport the Unity Package and overwrite **ONLY the scene and Custom FBX**. You should then be able to overwrite it again with the FBX you exported from Blender again. 
+
+Just keep in mind you'll probably have to follow this guide from the top again, and that your avatar blueprint will be reset along with any changes to the scene itself. The materials *should* be fine if you don't reimport them or the textures.
+
+---
+
+>[!success]
+>You can now move on to [[📑 Avatar Documentation/👥 Avatar Bases/🐲 Drakonoid/🫧 Poiyomi Features|🫧 Poiyomi Features]] if you want a more in-depth look at the features used for this model in Poiyomi.

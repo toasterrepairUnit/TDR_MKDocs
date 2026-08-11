@@ -2,7 +2,7 @@
 weight: 1
 ---
 >[!info]
->This section talks about the various systems or interactions that are part of the avatar, going into detail about how it functions for people trying to modify the model, or learn more about how it functions.
+>This section talks about the various systems or interactions that are part of the avatar, and includes information about how they function.
 ## Corrective bones/MCH
 
 This avatar features multiple corrective bones that automatically help with the deformation of the mesh. Here’s a list of the ones used for this avatar, they should all be marked with an “MCH_” prefix, for “Mechanism”.

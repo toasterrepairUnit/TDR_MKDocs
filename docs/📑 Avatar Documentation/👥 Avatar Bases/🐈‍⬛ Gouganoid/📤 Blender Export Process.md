@@ -3,7 +3,7 @@ weight: 9
 ---
 
 >[!note] 
->This guide assumes you've already read the [[📀 Blender Customization]] section! The process of customizing is relatively the same for my newer avatars.
+>This guide assumes you've already read the [[📀 Blender Customization]] section!
 
 Assuming the green sliders are set to options that you’re happy with, then you’re almost done. We need to export a specific way in order for everything to work properly.
 
@@ -50,7 +50,7 @@ These settings are specific to my own workflow! Other avatar makers might need t
 >[!Warning] Warning
 >you don’t need to remove the menu to export to any other platform! THE MENU AND ALL USELESS BONES ARE ALREADY DELETED ON EXPORT! Deleting the menu only makes it harder and more time consuming to work on the model!
 
->[!NOTE] ALSO NOTE
+>[!NOTE]
 > After exporting, you can go back to Blender to undo the previous merge actions. I would suggest not keeping it merged in case you want to add or remove things in the future.
 
 >[!Info]- Export settings Explained (Optional)
@@ -78,4 +78,6 @@ If you’d like to know why these export settings matter and why I use them:
 >>I have created all visemes and poses for the bones using animations in blender, in case I needed to access them later. Having “Bake Animation” on would export these animations. These are not needed as the required animations are already in Unity. Exporting with this option active might pose your avatar in an undesired way on export, and will take significantly longer to export. Leave it UNCHECKED.
 
 >[!success]
->You can now move to [[📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🥡 Unity Import Process|🥡 Unity Import Process]]
+>To import the model into Unity, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🥡 Unity Import Process|🥡 Unity Import Process]]
+>
+>For info on retexturing the model, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📗 Substance Painter Projects|📗 Substance Painter Projects]]

@@ -2,7 +2,7 @@
 weight: 5
 ---
 >[!info]
->This section talks about the various systems or interactions that are part of the avatar, going into detail about how it functions for people trying to modify the model, or learn more about how it functions.
+>This section talks about the various systems or interactions that are part of the avatar, and includes information about how they function.
 ## Face Tracking
 
 Each prefab comes with the option for face tracking, but some setup might be required. Jerry’s Templates can be downloaded [here](https://www.google.com/url?q=https://github.com/Adjerry91/VRCFaceTracking-Templates&sa=D&source=editors&ust=1782772087583150&usg=AOvVaw3RWvAkiG8CDrwZDImPW5S_). They also include a tutorial for setting everything up [here](https://www.google.com/url?q=https://github.com/Adjerry91/VRCFaceTracking-Templates/blob/main/Packages/adjerry91.vrcft.templates/VRCFaceTracking%2520Template%2520Setup.pdf&sa=D&source=editors&ust=1782772087583593&usg=AOvVaw1jbUSOf3d4PUO5cU6AeXgj).
@@ -56,7 +56,7 @@ You might notice that both the breasts and pecs are overlaid on top of each othe
 ![[Gouga_BlendshapeNormalsIssue.png]]
 
 (Part of this section removed to due being out of date)
-Blendshape normals can now be exported from Blender, but this model was made during a time when it wasn't able to. The issue was that without blendshape normals, blendshapes like ones used on breasts would not update normals, as because of this, the normals look incorrect, as you can see on the above image on the left, when the expected result is on the right for comparison.
+Blendshape normals can now be exported from Blender, but this model was made during a time when it wasn't able to. The issue was that without blendshape normals, blendshapes like ones used on breasts would not update normals, as because of this, the normals look incorrect, as you can see on the above image on the left. The expected result is on the right for comparison.
 
 In order to keep custom normals and mitigate the issue with normals on breasts, I came up with this system where the chest can switch between both pecs and breasts meshes. I personally think this is much better than having to work on 2 separate models entirely like I did for the Drakonoid, and better than ignoring custom normals like on my other previous models.
 
@@ -99,7 +99,7 @@ It was found that [too many layers in an animator can hinder performance](https:
 
 ![[Gouga_LayerPerformance.png]]
 
-But these don’t need to be individual layers for each toggle. Everything can just be part of a big direct blend tree, which is less performance intensive!. The only requirement is for the parameter to be a float. Normally, this would take up a lot of parameter space, but if you set a parameter as a boolean in VRC’s parameter list when it’s meant to be a float, it still works! VRC “Converts” the values, and so you can control the float with a bool. I suggest looking into [Direct Blend Tree Combining](https://www.google.com/url?q=https://vrc.school/docs/Other/DBT-Combining/&sa=D&source=editors&ust=1782772087607405&usg=AOvVaw1fII5_-WSSiWeOwR2Sj6iA) to learn more.
+But these don’t need to be individual layers for each toggle. Everything can just be part of a big direct blend tree, which is less performance intensive! The only requirement is for the parameter to be a float. Normally, this would take up a lot of parameter space, but if you set a parameter as a boolean in VRC’s parameter list when it’s meant to be a float, it still works! VRC “Converts” the values, and so you can control the float with a bool. I suggest looking into [Direct Blend Tree Combining](https://www.google.com/url?q=https://vrc.school/docs/Other/DBT-Combining/&sa=D&source=editors&ust=1782772087607405&usg=AOvVaw1fII5_-WSSiWeOwR2Sj6iA) to learn more.
 
 Categories for this avatar’s Direct Blend Tree
 
@@ -187,3 +187,7 @@ You might want to change the eye trail color. To do this, you can go to the “T
 
 ---
 
+>[!success]
+>For creation notes, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/📋Creation Notes|📋Creation Notes]]
+>
+>For frequently asked questions, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐈‍⬛ Gouganoid/🔎 FAQ|🔎 FAQ]]

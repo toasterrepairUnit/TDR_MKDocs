@@ -3,7 +3,7 @@ weight: 0
 ---
 
 >[!info]
->This section talks about the various systems or interactions that are part of the avatar, going into detail about how it functions for people trying to modify the model, or learn more about how it functions.
+>This section talks about the various systems or interactions that are part of the avatar, and includes information about how they function.
 # Corrective bones
 This avatar features corrective bones on the upper arm, lower arm, and thighs to minimize pinching points
 # Boob Bones

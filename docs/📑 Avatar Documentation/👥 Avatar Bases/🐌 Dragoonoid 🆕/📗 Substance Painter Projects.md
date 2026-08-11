@@ -15,7 +15,9 @@ There are 4 Substance painter Projects for the Dragoonoid:
 - Leggings
 
 There is currently no way to switch between UV maps in Substance, which is part of the reason Leggings are a separate project.
-
+# Alternate layers
+An optional layer for preset markings is included. Experiment and have fun!
+An optional layer puts lipstick on the bottom lip.
 ## Anchors
 
 This project has a lot of anchors. It's a good idea to become familiar with them before working on the project.

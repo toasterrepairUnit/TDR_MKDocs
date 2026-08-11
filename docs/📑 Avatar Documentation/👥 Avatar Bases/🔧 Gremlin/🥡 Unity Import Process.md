@@ -1,6 +1,10 @@
 ---
 weight: 9
 ---
+>[!note]
+>This section assumes you've already made the Unity project and imported the [[📦 Prerequisite Packages]]. If you're new to using Unity for uploading avatars, follow the [[🟥 Unity And VCC Setup]].
+
+
 I haven't quite touched this model in a long time, and I didn't entirely know what I was doing when I made it. Some things might have broken since then.
 
 As usual, look for the scene file and open it. You should then see this:

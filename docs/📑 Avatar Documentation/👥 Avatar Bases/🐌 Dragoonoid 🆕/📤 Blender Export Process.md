@@ -61,7 +61,7 @@ These settings are specific to my own workflow! Other avatar makers might need t
 >[!Warning] Warning
 >you don’t need to remove the menu to export to any other platform! THE MENU AND ALL USELESS BONES ARE ALREADY DELETED ON EXPORT! Deleting the menu only makes it harder and more time consuming to work on the model!
 
->[!NOTE] ALSO NOTE
+>[!NOTE]
 > After exporting, you can go back to Blender to undo the previous merge actions. I would suggest not keeping it merged in case you want to add or remove things in the future.
 
 >[!Info]- Export settings Explained (Optional)
@@ -90,4 +90,5 @@ If you’d like to know why these export settings matter and why I use them:
 
 >[!success]
 >If you want to customize your textures, head to [[📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/📗 Substance Painter Projects|📗 Substance Painter Projects]].
+>
 >If you want to import the model into Unity, head to the [[📑 Avatar Documentation/👥 Avatar Bases/🐌 Dragoonoid 🆕/🥡 Unity Import Process|🥡 Unity Import Process]].

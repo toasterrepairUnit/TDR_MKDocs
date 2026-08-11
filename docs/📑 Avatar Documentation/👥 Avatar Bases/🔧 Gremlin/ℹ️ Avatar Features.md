@@ -1,6 +1,10 @@
 ---
 weight: 0
 ---
+>[!info]
+>This section talks about the various systems or interactions that are part of the avatar, and includes information about how they function.
+
+
 Once again, this model was (re)made years ago while I was still learning avatars 3.0 and as such, things don't always work properly. The use of gestures for certain parameters caused a lot of desync issues.
 
 # Weapon Holster System

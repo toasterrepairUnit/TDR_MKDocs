@@ -37,19 +37,21 @@ A lot of avatars that have face tracking also include an additional prefab to ma
 | ------------------------------------ | ------------------------------------ |
 Simply drag and drop this one onto the avatar's prefab just like we did for Jerry's template.
 
-
->[!info] 
->If you want to customize the model, such as changing the hair, head to the [[📀 Blender Customization]] section
-
->[!success] 
->If you want to upload, head to the [[🟩 Uploading the avatar]] section
-
-# Project Setup for Quest
+>[!Danger]
+>The face tracking extras template is provided with empty animation files and all keys are added by avatar creators for their specific avatar. Because of this, if another avatar in your Unity project uses face tracking extras for ears, the animations might conflict with each other because they have matching file IDs.
+# Project Setup for Quest avatars
 After creating a new avatar project, head to File>Build Settings and make sure the Android build is installed.
 
 ![[Unity_Android.png]]
 
-Then, you should see a "Platform" drop down menu. Change it to "Android" to be able to upload to Quest.
+Then, you should see a "Platform" drop down menu in VRCSDK's "Build" section. Change it from "Windows" to "Android" to be able to upload to Quest.
 
 >[!danger] WARNING
 >This assumes the avatar you're uploading is Quest compatible! Not all avatars are Quest compatible!
+
+>[!info] 
+>If you want to customize the model, head to the [[📀 Blender Customization]] section
+
+>[!success] 
+>If you want to upload, head to the [[🟩 Uploading the avatar]] section
+

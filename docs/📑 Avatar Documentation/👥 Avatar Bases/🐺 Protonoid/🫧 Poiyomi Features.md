@@ -4,6 +4,8 @@ weight: 6
 >[!note] 
 >Please refer to [[📚 Understanding Poiyomi]] for basics on how to use the shader.
 
+>[!Danger]
+>If using the latest version of Poiyomi, certain features may be broken until the material itself is updated to the latest version of Poiyomi.
 ## Decals
 [[📚 Understanding Poiyomi#Decals]]
 

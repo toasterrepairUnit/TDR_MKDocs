@@ -1,6 +1,10 @@
 ---
 weight: 3
 ---
+>[!note]
+>This section assumes you've already made the Unity project, imported the [[📦 Prerequisite Packages]] and opened the scene. If you're new to using Unity for uploading avatars, follow the [[🟥 Unity And VCC Setup]]
+
+# Importing the Custom FBX
 If you didn’t export it directly into the FBX folder in Unity, simply browse to your Dragoonoid’s project folder in your file explorer (not inside Unity) and OVERWRITE the existing Dragoonoid FBX with the one you exported from Blender. All the useless bones will be discarded. This should leave you with an avatar that only has the needed Physbones and regular bones. I set it up in a way that makes it so that you are able to overwrite the FBX more than once.
 
 Unfortunately, you cannot replace the FBX directly inside the Unity application, as it will instead create a duplicate version with _1 at the end, which is why we need to do it outside of the application. 
@@ -14,8 +18,6 @@ You can now take the custom Dragoonoid FBX that you exported and replace the one
 ![[Dragoo_ReplaceFBX.png]]
 
 We’re almost there!
-
----
 
 ## Fixing import issues
 
@@ -49,6 +51,16 @@ For the Body, This is shown in the inspector when clicking the Body mesh:
 
 These can easily get scrambled if any material is removed or changed between exports of the FBX. 
 
-## Adding the correct physbone settings
+---
+# Replacing textures with custom ones
 
+Once you’ve got all your textures exported, you can import them into Unity. The simplest way to do it would be to replace them in explorer like we did with the FBX, as there are specific import settings associated with each file that would be missing if we used a new texture. Each material’s textures are separated in their own folders in TDR_Dragoonoid>Textures.
+![[Gouga_OverwriteTextures.png]]
+Navigate to the correct folder and copy from the exported textures into their respective folders. The next time you click into Unity, it should have replaced the textures.
+## Adding the correct physbone settings
 Each hairstyle has its own physbone settings, I've provided a folder with all 3. You'll need to drag and drop the matching one onto the avatar's prefab.
+
+![[Pasted image 20260803175334.png]]
+
+# Face Tracking
+Don't forget, if you have face tracking, you'll need to follow instructions in [[🟧 Unity Project Setup#Face Tracking]]!

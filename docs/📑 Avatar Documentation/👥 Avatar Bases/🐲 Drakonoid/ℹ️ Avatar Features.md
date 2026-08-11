@@ -2,7 +2,7 @@
 weight: 0
 ---
 >[!info]
->This section talks about the various systems or interactions that are part of the avatar, going into detail about how it functions for people trying to modify the model, or learn more about how it functions.
+>This section talks about the various systems or interactions that are part of the avatar, and includes information about how they function.
 
 # Snap Flame
 When you make a finger point, then finger gun gesture on your right hand, a flame should appear. This used to work reliably, but something changed along the way in the SDK and now it seems very unreliable.
@@ -22,5 +22,5 @@ Provides a quick way to access all finger gestures without using finger gestures
 Allows a very basic hue slide for the body color and eye color.
 
 # Finger position bug
-The Drakonoid shipped with custom hand poses. Along the way, VRChat decided to use SteamVR's hand rig, which drastically changed the muscle limits associated with finger bones. 
+The Drakonoid shipped with custom hand poses. Along the way, VRChat decided to use SteamVR's hand rig, which drastically changed the behavior and look of muscle limits associated with finger bones. 
 This may be fixed by clicking the FBX file and going to Rig>configure and tweaking the finger min and max values. Resetting limits may fix it, but I haven't gone back to test this. I apologize for the inconvenience.
