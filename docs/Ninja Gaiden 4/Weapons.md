@@ -1,3 +1,8 @@
+---
+weight: 9
+---
+
+Weapons
 # Takeminakata
 - Average damage
 - Good delimb chance

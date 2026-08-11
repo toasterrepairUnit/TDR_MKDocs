@@ -1,3 +1,7 @@
+---
+weight: 8
+---
+Enemies
 # D.D.O
 ## D.D.O Soldier: Sword
 - Their close power attack is their jump
@@ -303,7 +307,7 @@ Identical to Regular Goliath but their attacks leave electricity on the ground, 
 - most main attacks are relatively easy to parry with noticeable telegraphing
 ## Boss 3
 ### Sanzeon
-- Parrying this boss is not worth the trouble.
+- Parrying this boss is very hard and not worth the trouble imo.
 - just interrupt their power attacks with a bloodraven attack and get a few hits in until it teleports. Weapon #2 is great for this. wait until there's a power attack, do a fully charged BloodRaven Y Drill attack, and right at the end, he can either teleport or do another power attack right away, so just wait to see which one and either move or continue your Y combo, and watch his health disappear.
 - it has a very predictable rhythm to its first phase attacks.
 - in second phase, some attacks are very quick and almost not reactable.
@@ -329,19 +333,19 @@ phase 2
 - Bell projectiles
 - Flying into Grounded spin attack
 - Wing Slap
+- Wing explode
 In 2nd phase, he tends to fly a lot. some of his new moves are not really useful to parry (like the bells) but he does keep the rest of his moves.
-
 ## Veilotl
-you're generally looking for his 2 hit combo. block or dodge the first hit then try to parry the second, then wail on him.
+you're generally looking for his 2 hit combo where his hand goes high up to slam down. block or dodge the first hit then try to parry the second, then wail on him.
 you can FS away when he jumps
-stay away when he's on his back or attack from a distance, or take care of adds.
+stay away when he's on his back or attack from a distance, or take care of adds. 
 
 ## Totyos
-- a lot of his attacks look similar, but the one you should look out for is the grab in 2nd phase. he does a 360 spin with his tongue out, so jump out of the way.
-- as usual, interrupt the power attacks, parries are a bit too risky on this guy
+- a lot of his attacks look similar, but the one you should look out for is the grab in 2nd phase. he does a 360 spin with his tongue out, so Wind path to avoid it.
+- as usual, interrupt the power attacks, parries are risky on this guy. I found it very hard to read his moves.
 ## D-1018 Chariot (Boss)
 Phase 1: 
-- Try to stay behind them, if they move, just dodge and wait for their hitbox to disappear then use flying swallow to quickly move behind them.
+- Try to stay close so the railgun doesn't appear, if they move, just dodge and wait for their hitbox to disappear then use flying swallow to quickly close distance.
 - Keep your attacks very short. If the rollers point forward, it will probably start shooting and spinning. Stay as close as you can to their rear. The rollers in this state are the easiest to parry or backlash parry, which leaves enough time to do a full Bloodbind Y combo on your new weapon, or your damage dealing option of choice.
 - You can also play it somewhat safe by doing the Hold/release X combo with weapon #4 over and over.
 - Keep an eye out for the missiles, if you don't recover in the air or when touching the ground, you'll get hit over and over.
@@ -352,27 +356,35 @@ Phase 2:
 - Stay away, as the spin attacks when close are strong and come out almost too fast to react.
 - It will sometimes stop and open up the rear to cool itself down. It won't move for a bit so you can do a quick combo on it and get away right after.
 - When the vertical laser happens, Dodge sideways+Jump over and over or just run, but be careful of the ground circles, run diagonally forward so you can see where you go better. If you get too close to a wall, wait for the laser to be pointed down or up then change direction. do NOT get caught at the edge of the level or it'll trap you in a corner since after this move it tends to charge at you quickly.
-- Spin laser: Interrupt this attack with any bloodraven ranged attack.
-# Boss uuhh # something
-## Ryu Hayabusa
+- Spin laser: Interrupt this attack with any bloodraven ranged attack. Tends to do this always after the vertical laser.
+## Boss uuhh # something
+
+>[!note]- SPOILER
+>Ryu Hayabusa
+>
 He's just like me fr fr
 I know Ryu might seem really scary, unpredictable and hard but his behavior is pretty easy to manipulate if you know how he works. all you need is to be able to parry or perfect block one or two specific attacks.
-
+>
 You see, Ryu is greedy and has some bad habits from his NG1 days. If there's any orb lying around, he is programmed to try an ET as soon as humanly possible, even if you're right next to him. You can interrupt it with a power attack, but be aware that he often tries a second and third time if you're not quick enough. His affinity for orbs is your biggest opening to do some serious damage, and you can make the fight a LOT easier this way.
-
+>
 Parrying, backlash parrying, perfect block or bloodraven perfect block all spawn orbs. Be acutely aware of this. the moment you perform any of these moves, it'll spawn an orb and leave Ryu unable to block or attack for a significant period of time, but his behavior gets overwritten by the orbs and so he can still charge an ET if an orb is nearby. 
-
+>
 So here's the plan: We trigger a series of events in which we know exactly what will happen. And we know what happens when an orb is spawned: Ryu will always try to ET.
 To spawn an orb, we need to backlash parry an attack or interrupt a power attack. The moment this happens, 2 things can occur. Ryu can get launched far away or stay in front of you, depending on the weapon you're using.
-- If you backlash parry and he gets launched far away, wind path towards him (which prevents orbs from getting absorbed) and get ready to interrupt his ET. He might try a second time, and if he tries a second time, he always tries a third time. If he didn't do it a second time, launch him and izuna drop, and charge an ET when landing from the izuna drop's bounce. Be careful if you tried to launch him while he charged an ET, as he might be able to catch you with the ET on the way down. He might block the izuna drop, which is great, because once you drop to the ground, he'll do his spin attack and land on top of you, which is one of his easier moves to backlash parry, and at this point, he usually is against a wall, so you're often close enough to launch him again without him having the time to do an ET. rinse and repeat until your meter is low.
-- If he crumples or staggers in front of you. simply launch him and izuna drop, then charge an ET on landing from the izuna drop's bounce. you have enough time to fully charge an ET if an orb was absorbed.
-
-
-The ideal scenario is to launch him with a power attack so that it interrupts his ET, then air combo into an izuna drop. after bouncing from the izuna drop, do an on landing lvl 3 UT.
-
+>- If you backlash parry and he gets launched far away, wind path towards him (which prevents orbs from getting absorbed) and get ready to interrupt his ET. He might try a second time, and if he tries a second time, he always tries a third time. If he didn't do it a second time, launch him and izuna drop, and charge an ET when landing from the izuna drop's bounce. Be careful if you tried to launch him while he charged an ET, as he might be able to catch you with the ET on the way down. He might block the izuna drop, which is great, because once you drop to the ground, he'll do his spin attack and land on top of you, which is one of his easier moves to backlash parry, and at this point, he usually is against a wall, so you're often close enough to launch him again without him having the time to do an ET. rinse and repeat until your meter is low.
+>- If he crumples or staggers in front of you. simply launch him and izuna drop, then charge an ET on landing from the izuna drop's bounce. you have enough time to fully charge an ET if an orb was absorbed.
+>
+>The ideal scenario is to launch him with a power attack so that it interrupts his ET, then air combo into an izuna drop. after bouncing from the izuna drop, do an on landing lvl 3 UT.
+>
 at the start of the fight, there's around a 50% chance that he tries a flying swallow before or after his shuriken, so it's easy to see coming. in the middle of the fight, it's less likely that you'll be able to parry the first hit.
 
-# whatever she's called fuck
+>[!note]- Final Boss Phase 1
+>It's really annoying. Remember to interrupt power attacks. backlash parrying him is not exactly easy.
+
+>[!note]- Final Boss Phase 2
+Keep Ryu's fight advice in mind. The fight is very similar but learn to parry the bloodraven attacks. You already know the timing, just need to get used to being on the other side :)
+# DLC
+## Whatever she's called fuck
 
 phase 1
 

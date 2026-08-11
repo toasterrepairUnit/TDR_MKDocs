@@ -1,19 +1,22 @@
+---
+weight: 10
+---
 I recommend Control Scheme #3, as it's the control scheme of the first game and the one that personally makes more sense to me. LB is block and RB is BloodRaven mode.
 note that some things will need to be unlocked. not everything listed is accessible from the start.
 ## Essence
-- Obliterating enemies (or killing them, sometimes) makes them drop essence (colored Orbs). 
-- This essence lingers around for a bit and is automatically absorbed if you are not doing anything, or when no enemies are present. ==It also gets automatically absorbed if you dodge and then jump==. To prevent it being absorbed between waves, keep attacking or block, or use Wind Path.
-- Essence is often tied to your currency, health or ninpo in these games. (NG4 is health)
-- Weaker enemies will drop smaller amounts of essence, and strong enemies will drop more potent orbs
+- Obliterating enemies or killing them makes them drop essence (colored Orbs). 
+- This essence lingers around for a bit and is automatically absorbed if you are not doing anything, or when no enemies are present. **It also gets automatically absorbed if you dodge and then jump.** To prevent it being absorbed, keep attacking or hold block and dodge, or use Wind Path.
+- Heals you by a very small amount. seems to recover temporary damage at a greater ratio.
+- Weaker enemies will drop smaller amounts of essence, and strong enemies will drop more potent orbs, but luck can play a part in the size.
 ## Karma
 - Basically arcade style points. In older games, is sometimes tied to currency.
-## Permanent Damage
+## Permanent/Temporary Damage
 - 2 types of damage exist, temporary (red bar) and permanent (similar to monster hunter) (NG2 and up)
 - Ranged enemies will do temporary damage, which you can recover by dealing damage (NG4 only) or collecting essence, or waiting.
-- Entering BloodRaven mode and performing attacks gives hyper armor and turns most permanent damage into temporary damage. (NG4 only)
+- Entering BloodRaven mode and performing attacks gives hyper armor and turns most permanent damage you receive in that state into temporary damage. (NG4 only)
 ## Ultimate Technique (UT) - Hold Y
-- Lets you charge a massive invincible attack. In previous games, this multiplied the Karma/Essence you got from kills by up to 7x on the max charge level.
-- UTs can get you out of a tight spot, give you some breathing room, and deal massive damage to annoying enemies and crowds. 
+- Lets you charge a massive invincible attack. 
+- UTs can get you out of a tight spot, give you some breathing room, and deal massive damage to annoying enemies and sometimes crowds. 
 - You do not usually charge one on its own as it takes a while and leaves you open. 
 - You can usually absorb a bit of damage before getting staggered out of the charge animation. See ETs and OLs for more.
 - Certain enemies can and WILL block raw UTs.
@@ -22,14 +25,14 @@ note that some things will need to be unlocked. not everything listed is accessi
 ## Essence Technique (ET) - Hold Y with essence floating nearby
 - Is an unlockable in NG4, contrary to other games.
 - Charging a UT will let you absorb essence nearly instantly.
-- This is different between each game, but doing this essentially "spends" this essence, so in NG1 for instance, you only get 10% of the amount of Karma you would normally get **in exchange for instantly charging your UT to its second or max level, depending on the amount you absorb.** 1-2 small orbs are usually enough to charge up to level 2, and you can reach level 3 if you hold for juuust a bit longer.
-- You generally do not want to do an ET without doing an OL first, as the animation is very slow to start otherwise. one of my favourite ways to do this is right after bouncing from an Izuna Drop.
-- FULLY charged ETs can't be blocked
+- Absorbing essence will make your lvl 3 ET unblockable in most scenarios, including bosses.
+- You generally do not want to do an ET without doing an OL first, as the animation is very slow to start otherwise. one of my favourite ways to do this is right after bouncing from an Izuna Drop or a dodge.
+- FULLY charged ETs can't be blocked in the majority of cases. Bosses can on rare occasions block it if they're doing certain attacks.
 ## On Landing (OL)
 - In all NG games, one of the most important techniques is the OL. 
 - Many actions can be buffered or inputted right as you land, and they can skip parts of windup animations.
 - It's important to understand that On Landing does not just mean landing from a jump. it means **On Landing**. Landing from a dodge, landing from an attack, landing from being knocked back, most of these work for OLs, as long as the action does not have uninterruptable recovery frames (like helmet splitter or flying swallow). 
-- Traditionally, a lot of OLs were done after a dodge jump since it's safer and faster than after a regular jump, and lets you reposition easily, but NG4 prevents this by making dodge jump absorb essence, so in order to do this without absorbing essence, you need to use Wind Run instead.
+- Traditionally, a lot of OLs were done after a dodge+jump since it's safer and faster than after a regular jump, and lets you reposition easily. In NG4, you'll need to use a wind path to avoid absorbing essence during your jump.
 - In NG4, perfect dodging gives you an OL opportunity, and I can't overstate how good this is.
 - You can OL after an Izuna drop's bounce. (Only noticed this after playing NG3)
 - In most NG games, you can also chain OL jumps by pressing forward and jump right before landing, which allows you to get rid of your landing recovery frames and abuse I-frames (useful for ghost fish), but you can only chain jumps with Wind Run in NG4.
@@ -98,6 +101,10 @@ note that some things will need to be unlocked. not everything listed is accessi
 ## Guard Crush
 - Some attacks can be blocked, but will break your guard and give you chip damage. People will refer to these attacks as something that Guard Crushes.
 - These attacks were essentially reworked into "Powerful Attacks" in NG4.
+
+# Hyper Armor
+- Charging a Bloodraven attack gives you hyper armor and turns damage you take into temporary damage.
+- Certain Bloodraven attacks, once they are charged or while they are charging, will deflect incoming attacks and projectiles in certain conditions (mostly from the front, unless the move is AoE. For Takeminakata, only occurs while releasing a fully charged attack)
 ## Flying Swallow (FS) - In Air Forward+Y
 - While this move is good to deal with weak enemies, do not spam it on harder ones or enemies will catch you during the recovery or certain enemies will punish you for doing it at all (mostly in older games). It's not great for dealing actual damage.
 - Can instakill delimbed enemies, provided that they don't block it. For enemies on the ground, delay your Flying swallow to make it go lower.
@@ -152,18 +159,24 @@ note that some things will need to be unlocked. not everything listed is accessi
 ## Perfect Block
 Generally the same as parrying but Unlike parrying, perfect blocking staggers enemies for a bit. It's hard to say if the window is bigger than a parry, though.
 ## Blocking (BloodRaven Form)
-Holding block and the Bloodraven mode button will let you block power attacks at the cost of meter. ==It'll also change your dodge to a much faster one that allows you to interrupt your own recovery frames on certain attacks that leave you vulnerable for a while==. Note that this dodge has much shorter invincibility frames but lets you move relatively fast and much farther than a regular dodge, and can be chained together in a way that rivals running (especially with weapon #2)
+Holding block and the Bloodraven mode button will let you block power attacks at the cost of meter. **It'll also change your dodge to a much faster one that allows you to interrupt your own recovery frames on certain attacks**. Note that this dodge has much shorter invincibility frames but lets you move relatively fast and much farther than a regular dodge, and can be chained together in a way that rivals running (especially with weapon #2).
+
+# Block Stun
+When blocking a hit, you enter block stun for a short period of time. If an enemy has a combo, that means you're stuck blocking until they either stop attacking you briefly or your guard breaks.
+A lot of enemies will have short windows between combo attacks that allow you a way out of block stun.
+
+# Block Stun Cancelling
+If you're in block stun, you can enter bloodraven mode. When in bloodraven mode, the next hit you block will negate block stun, meaning you can dodge out of (or parry) an enemy's combo as long as you have meter.
 
 # Dodge
 - can be performed very quickly, interrupts a lot of animation frames and recovery frames
 - your regular dodge's recovery frames make you vulnerable. be careful not to spam it. some attacks are designed to catch you on your dodge's recovery frames, notably the breakdance-jump the D.D.O enemies do.
-- If you are ever stuck in an attack that keeps you on block stun (not guard crushed), hold the bloodraven mode button. The next attack you block will negate most of your block stun, allowing you to dodge or parry.
 - You can interrupt your dodge INSTANTLY with an OT, GT or WR
 
 ## Hit confirm
 - some enemies will dodge out of your attacks. you can often prevent them from dodging (or pre-emptively tell if they'll dodge/block) by using a shuriken on them before attempting a combo. (especially useful on Enenras or other dodge-prone enemies)
-- ==Shuriken can interrupt enemy attacks and comes out extremely fast. Useful when using slower weapons or mid-combo==
-- This concept is extremely important in NG1, and some moves are specifically used to hit confirm like windmill slash.
+- **Shuriken can interrupt enemy attacks and comes out extremely fast. Useful when using slower weapons or mid-combo**
+- This concept is extremely important in NG1, and some moves are specifically used to hit confirm like windmill slash. Some of these moves exist in NG4 as well, but feel less like openers for the most part.
 ### When should UTs/ETs be used?: 
 The only downside to using it is losing the very little amount of health that orbs give you, so you can technically use them whenever, but there will come a point (especially in purgatory) where there are big annoying enemies that are hard to deal with in a crowd. This is when UTs and ETs shine.
 
@@ -190,20 +203,19 @@ Rage mode adds 10 extra points for every hit of your weapon. Combining this with
 - you can assign colors to enemy types in accessibility settings and can help with enemy prioritization. (like spotting ranged enemies easily)
 - When you hit a blocking enemy ~5 times, they can immediately go into one of their many attacks. you can use a bloodraven attack to prevent them from blocking for a short time.
 - You can perfect dodge (once) AND PERFECT BLOCK in the air
-- ==you can guillotine throw certain enemies out of power attacks==
+- **You can guillotine throw certain enemies out of power attacks**
 - you can slide behind enemies during a perfect dodge by pointing towards them
 - You can guillotine throw most man sized enemies when they do a jump power attack.
 - Izuna drop behaves similarly to GT, in that an enemy can jump up to you during a power attack and you can Izuna drop them out of their power attack
-- ==THROWING SHURIKEN AT A WALL SLAMMED ENEMY STRAIGHT ON REPEATS THE WALL SLAM FOR EVERY SHURIKEN==
+- **THROWING SHURIKEN AT A WALL SLAMMED ENEMY STRAIGHT ON REPEATS THE WALL SLAM FOR EVERY SHURIKEN. WORKS WITH WEAPON #4!!**
 - BloodRaven perfect block does not use meter, but regular BloodRaven block does.
 - Blocking with BloodRaven mode active can prevent Power Attacks from breaking your guard at the cost of meter.
 - destructibles can contain essence.
 - Know your I-frame moves. Guillotine throw, wind path, wind run, mirage, UT, Izuna drop, obliterations... Remember these moves if you are in a pinch and don't feel confident parrying or even dodging an attack. Guillotine throwing enemies and obliterations saved me from SO MANY power attacks that I couldn't parry, it's almost like cheating.
-- ==Use items. the penalty for using items is much less severe than the penalty for dying.==
+- **Use items. the penalty for using items is much less severe than the penalty for dying.**
 - Use the stronger healing items. that makes you use up less items than using a bunch of the weaker ones, thus hurts your score less.
 - When you press heavy attack after landing from Mirage, the game makes you vulnerable until you depress the button due to the fact that it has to choose between whether or not you're performing an OL ET or the reflect ability. it's rare to actually be hit during this and you still have hyper armor, but power attacks can still hit you through it.
 - You can parry when letting go of attack button while performing a Bloodraven mode attack. Might not need to be in bloodraven mode but more testing needed. This might be happening because of queued attacks?
 - Bloodraven dodge can be used to cancel recovery frames that you normally can't with a shuriken, FOR FREE
 - you can change weapons mid-dodge and use that weapon's mirage attack or finisher.
 - When doing an OL ET from dodging, if you don't charge fully and let go, it'll let you queue up the mirage attack instead, removing the risk of charging an OL ET.
-

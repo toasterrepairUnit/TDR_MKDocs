@@ -1,4 +1,5 @@
 This entire chart might be flawed because I think the damage depends on whether or not you broke their power attack stance before attacking.
+Regardless: attack ring is not worth it. it isn't noticeable. Opulent pipe is not worth it either. Draconic texts is the only thing that actually doubles damage from gleam attacks.
 # Takeminakata
 
 - Parry (Perfect Fatal Flash):  
