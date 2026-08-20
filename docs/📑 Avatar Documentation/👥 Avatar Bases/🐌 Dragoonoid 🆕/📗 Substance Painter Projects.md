@@ -7,6 +7,10 @@ This section will cover specific information about the Dragoonoid Substance Pain
 >For a crash course on how to use Substance Painter, head to the [[🌱 Substance Painter Basics]] section
 
 Even if you’re experienced with Substance Painter, I advise you to read this next section of the guide.
+# Universal Substance Painter Project
+If you don't have Substance Painter 2026, I've included a .USPP file. Head to [[🌱 Substance Painter Basics#Universal Substance Painter Projects|Universal Substance Painter Projects]] for more information.
+
+# Dragoonoid Projects
 
 There are 4 Substance painter Projects for the Dragoonoid:
 - Body
@@ -15,6 +19,9 @@ There are 4 Substance painter Projects for the Dragoonoid:
 - Leggings
 
 There is currently no way to switch between UV maps in Substance, which is part of the reason Leggings are a separate project.
+
+>[!warning]
+>If you plan on using both the SFW and NSFW versions of the avatar, use the NSFW version of the Substance Painter Project! It will export both SFW and NSFW versions!
 # Alternate layers
 An optional layer for preset markings is included. Experiment and have fun!
 An optional layer puts lipstick on the bottom lip.
@@ -54,7 +61,7 @@ This is the template settings I use for this project. Know that these settings m
 >[!warning] 
 >Using the official export template from Poiyomi may not give the desired results!
 
-![[Dragoo_ExportSettings.png]]
+![[Dragoo_ExportSettingsv2.png]]
 
 User0= R (Goo dots)
 
@@ -66,7 +73,7 @@ User3= A (Unused)
 
 User4= Emissive (Alpha)
 
-User5= Wetness mask for Packed mask (blue channel)
+User5= Wetness mask for "Packed" texture
 
 User6= Subsurface Scattering Color
 

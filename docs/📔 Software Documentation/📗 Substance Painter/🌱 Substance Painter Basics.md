@@ -1,7 +1,28 @@
 ---
 weight: 1
 ---
-This section will walk you through how to use Substance Painter to customize your avatar. When opening a Substance Painter file, you should see something similar to this:
+This section will walk you through how to use Substance Painter to customize your avatar. 
+# Universal Substance Painter Projects
+The first thing to know about Substance Painter is that you cannot open newer projects with an older version. Attempting to open a Substance Painter 2026 project with Substance Painter 2024 will not work. 
+
+Thankfully, someone made a plugin that allows one to save a project to a Universal Substance Painter Project file which can be opened with most versions of Substance Painter.
+
+This plugin can be found [here](https://github.com/Yeusepe/Universal-Painter-Files).
+The install instructions for this plugin can be found [here](https://github.com/Yeusepe/Universal-Painter-Files)
+
+Once installed, you'll see a new drop down menu named "Universal" which allows you to open a Universal Substance Painter Project File even if your Substance Painter version is older than the project.
+
+![[Substance_UniversalDD.png]]
+
+
+>[!warning]
+>This plugin only works if the person who originally made the project includes a .USPP file. 
+>
+>Additionally, if your Substance Painter version is too low, certain features may not be able to be converted.
+
+I've made most of my projects with a relatively old version of Substance, so this step may be unnecessary in a lot of cases.
+# Opening the file
+When opening a Substance Painter file, you should see something similar to this:
 
 ![[Substance_Splash.png]]
 
