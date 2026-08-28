@@ -81,17 +81,6 @@ To recap:
 - When Boobsize is at 0.5 and Chub is at 1.0:        The Chub body blendshape and the default boob blendshape is active
 - When Boobsize is at 1.0 and Chub is at 1.0:        The Chub body blendshape and the boobbig blendshape is active
 
-## Blendtree workflow
-
-I realize some of you might be confused or intimidated by this, so let me explain.
-
-![[Dragoo_Blendtrees.png]]
-
-It was found that [too many layers in an animator can hinder performance](https://www.google.com/url?q=https://vrc.school/docs/Other/Benchmarks/&sa=D&source=editors&ust=1782857457384734&usg=AOvVaw0R5KJax25D4diFkr_dQ03G). Before this, I had on average 50 layers in my animator for my avatars. Multiply that by the number of people in the instance, and you can imagine how this might start to get performance intensive, especially when so many of these layers were simple toggles.
-
-![[Dragoo_LayerPerformance.png]]
-
-But these don’t need to be individual layers for each toggle. Everything can just be part of a big direct blend tree, which is less performance intensive! The only requirement is for the parameter to be a float. Normally, this would take up a lot of parameter space, but if you set a parameter as a boolean in VRC’s parameter list when it’s meant to be a float, it still works! VRC “Converts” the values, and so you can control the float with a bool. I suggest looking into [Direct Blend Tree Combining](https://www.google.com/url?q=https://vrc.school/docs/Other/DBT-Combining/&sa=D&source=editors&ust=1782857457385880&usg=AOvVaw1hQa-H6S8FYLYHUnbrX3cB) to learn more.
 ## Blendtree Layer contents
 Let’s go over what we can in regards to these Blendtrees
 

@@ -43,7 +43,7 @@ The order of these slots may change, but for the Body, the first slot should be 
 >[!warning]
 >If using the Skull version of the basic pack, you will see 4 different slots in the above picture. In order for the face shown in the armor to work, we need both materials named "Face" slotted in. One is in TDR_Protonoid>Materials and the other is in TDR_Protonoid>Materials>OutfitPack.
 >
->![[Pasted image 20260809161544.png]]
+>![[Proto_SkullException.png]]
 
 
 For the Armor, it should be Armor, InfinityPoiyomi and Transparent.

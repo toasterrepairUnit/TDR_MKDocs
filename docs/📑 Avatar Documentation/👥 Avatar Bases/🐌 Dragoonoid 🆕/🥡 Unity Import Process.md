@@ -54,13 +54,13 @@ These can easily get scrambled if any material is removed or changed between exp
 ---
 # Replacing textures with custom ones
 
-Once you’ve got all your textures exported, you can import them into Unity. The simplest way to do it would be to replace them in explorer like we did with the FBX, as there are specific import settings associated with each file that would be missing if we used a new texture. Each material’s textures are separated in their own folders in TDR_Dragoonoid>Textures.
+Once you’ve got all your textures exported from Substance, you can import them into Unity. The simplest way to do it would be to replace them in explorer like we did with the FBX, as there are specific import settings associated with each file that would be missing if we used a new texture. Each material’s textures are separated in their own folders in TDR_Dragoonoid>Textures.
 ![[Gouga_OverwriteTextures.png]]
-Navigate to the correct folder and copy from the exported textures into their respective folders. The next time you click into Unity, it should have replaced the textures.
+Navigate to the correct folder (TDR_Dragoonoid>Textures, and then Body, Clothing or Hair) and copy the textures you exported from Substance. Then, paste them into their matching folders. The next time you click into Unity, it should have replaced the textures.
 ## Adding the correct physbone settings
-Each hairstyle has its own physbone settings, I've provided a folder with all 3. You'll need to drag and drop the matching one onto the avatar's prefab.
+Each hairstyle has its own physbone settings, I've provided a folder with all 3. You'll need to drag and drop the matching one onto the avatar's prefab. This reduces the amount of physbone scripts and keeps the avatar at medium rating.
 
-![[Pasted image 20260803175334.png]]
+![[Dragoo_ChoosePhysbone.png]]
 
 # Face Tracking
 Don't forget, if you have face tracking, you'll need to follow instructions in [[🟧 Unity Project Setup#Face Tracking]]!

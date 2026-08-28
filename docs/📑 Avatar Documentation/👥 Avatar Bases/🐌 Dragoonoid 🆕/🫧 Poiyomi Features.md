@@ -19,7 +19,7 @@ That said, an animation also substracts the decal from the "1B" global mask in o
 >Changing the color of the leggings to black might make the wet effect appear. It's not exactly an ideal setup, but at least leaves some decal slots open for other uses.
 # Decals
 Used for nipple pasties, leggings & arm warmers (base color, and another to allow a tiling texture to sit above the leggings, as the detail texture would get replaced by decals.
-Leggings texture: applies
+Leggings texture: applies a cloth texture to the leggings due to issues when using the detail map section.
 # Matcap
 Used on the goo, hair, the subtle scales, eye shine and the Wet effect.
 
@@ -38,20 +38,22 @@ This slot is empty as it uses the global mask function under "GSAA & Advanced Co
 R Channel: Metallic
 G Channel: Glossiness
 B Channel: Reusing Glossiness
-A Channel: Unused
+A Channel: Unused on this avatar
 
+# Emissions
+On the Face material, eyes glow slightly as a stylistic choice.
+On the Body material, the first emission slot does not have anything, but contains animations to prevent emissions from showing up on the leggings. If you have emissives on the Body and don't want them to glow through the leggings or arm warmers, you can just use this slot.
 ## UV map slots
 The first UV map in this avatar is used for textures. The second is for the UV tile discard function. The third one is used for the leggings/arm warmers, and the 4rth is specifically for the nipple pasties.
 
 ![[Dragoo_UVMaps.png]]
 
-| Clothing UV map                      | Pasties UV map                       |
-| ------------------------------------ | ------------------------------------ |
+| Clothing UV map            | Pasties UV map            |
+| -------------------------- | ------------------------- |
 | ![[Dragoo_UVClothing.png]] | ![[Dragoo_UVPasties.png]] |
-
 ### Clothing UV map:
 
- It is specifically unwrapped to only have the leg and arms take up the UV space, while the rest of the body is small and in the corner. this allows the use of much smaller textures instead of having a duplicate of the main body, and the squared UVs allow for detail textures to align at the seams instead of being at an angle.
+ It is specifically unwrapped to only have the leg and arms take up the UV space, while the rest of the body is small and in the corner. this allows the use of much smaller textures instead of having a duplicate of the main body, and the squared UVs allow for detail textures to align at the seams.
 
 ### Pasties UV map
 Unwrapped for the pasties decal on the Misc material. This unwrap of the breasts is not as warped as the main texture, and does not have the seam nearly as close to the tip of the breasts, allowing more room to shrink or grow the pasties with breast size.
@@ -79,19 +81,19 @@ Slot 1: Reflections and Specular
 R: Metallics
 G: Glossiness
 B: Mask used to prevent wetness matcap from showing up on eyes
-A:Ambient Occlusion
+A: Ambient Occlusion
 
 Slot 2: Leggings mask
 R: Leggings
 G: Arm Warmers
-B: Stripes (Unused but could be used by user for changing colors)
+B: Stripes (Unused)
 A: Both Arm Warmers and Leg Warmers
 ### Goo
 Slot 1: Reflections and Specular
-R:Metallic
-G:Glossiness
-B:Unused
-A:Unused
+R: Metallic
+G: Glossiness
+B: Unused
+A: Unused
 
 Slot 2: Masks mainly used for different matcaps.
 R: Dots

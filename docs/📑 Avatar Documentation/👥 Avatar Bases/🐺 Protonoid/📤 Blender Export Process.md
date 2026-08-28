@@ -37,7 +37,7 @@ You should have something that looks like this:
 >Repeat this process for the Armor section, until you’re left with only Body and Armor. **Do not merge Body and Armor together**.
 
 
-![[Pasted image 20260808192441.png]]
+![[Proto_CollectionTut.png]]
 
 >[!warning]
 >To be clear, Only the currently visible objects need to be merged. Ignore the greyed out ones. Also, don't merge things between collections! (VirtualFace is part of Body, not Armor)

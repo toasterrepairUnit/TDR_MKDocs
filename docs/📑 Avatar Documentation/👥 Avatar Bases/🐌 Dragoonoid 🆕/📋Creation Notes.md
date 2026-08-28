@@ -6,7 +6,7 @@ weight: 0
 ## First Iteration
 This avatar was first created around 2021 as a personal project. The first iteration of the model was not made with VRChat in mind, and as such, I didn't give much thought to proportions. I was not happy with the way the model looked either, and remade it almost entirely from scratch.
 ## Second Iteration
-I then used it as a way to learn how to do a proper animation rig in Blender, following Pierrick Picault's "The Art of effective Rigging" class. This class is no longer on Gumroad, having been replaced with an updated, online-only video series on their website for double the price. 
+I then used this remade model as a way to learn how to do a proper animation rig in Blender, following Pierrick Picault's "The Art of effective Rigging" class. This class is no longer on Gumroad, having been replaced with an updated, online-only video series on their website for double the price.
 
 Once I had completed the class, I felt like I had learned a lot about blender's driver system and used that information to make my avatar customization menu on the Drakonoid. 
 
@@ -20,7 +20,7 @@ I then focused on the Drakonoid, and only came back to the model after finishing
 ## Fourth Iteration
 I had figured out a way to move/resize parts of the armature without ruining Blendshapes. I tweaked the proportions as much as I could to improve the feel in VRChat, remade the hands and feet, tweaked some shapes like the neck, face, hips... and eventually just remade most of the model again. 
 
-Since the last time I touched this model, I had learned a lot about how to use a UDIM workflow. The previous iteration of the model needed a 4k texture, and I was not happy about that. I spent a lot of time trying to figure out a way to unwrap this model and not need a 4k resolution, but the massive thighs, long neck and tentacles took a lot of space in the UVs. I ended up needing to use 4 UDIM tiles to get a decent enough textile resolution, which is not exactly ideal, but I had to make it work. I'd take the few extra draw calls if it meant using less texture memory/VRAM.
+Since the last time I touched this model, I had learned a lot about how to use a UDIM workflow. The previous iteration of the model needed a 4k texture, and I was not happy about that. I spent a lot of time trying to figure out a way to unwrap this model and not need a 4k resolution, but the massive thighs, long neck and tentacles took a lot of space in the UVs. I ended up needing to use 3 UDIM tiles to get a decent enough textile resolution, which is not exactly ideal, but I had to make it work. I'd take the few extra draw calls if it meant using less texture memory/VRAM.
 
 One thing that particularly took a lot of work is that I wanted to test out a different way to do swappable parts of the mesh. In order to get the full picture, I'll have to explain the reason for this workflow. 
 
@@ -59,9 +59,9 @@ I am very happy with the result of this experiment and will include it in my fut
 
 ## Stretch and squish
 Unlike my previous models, which used receivers for this effect, I tried implementing the squish and stretch feature of physbones on the breasts for this model. 
-Through experimenting a lot, I noticed that a single bone behaved much better for this purpose than a chain of multiple bones. I also noticed that a bug with Physbones caused the squish and stretch value to jitter drastically during movement, but the squish and stretch felt like a huge improvement, which is why I opted to use immobile world, which caused yet another issue to appear: in very big worlds (like Fish!), moving physically in your playspace would sometimes snap the physbones to different parts in 3D space, most likely due to floating point precision errors.
+Through experimenting a lot, I noticed that a single bone behaved much better for this purpose than a chain of multiple bones. I also noticed that a bug with Physbones caused the squish and stretch value to jitter drastically during movement, but the squish and stretch felt like a huge improvement inmovement, which is why I opted to use immobile world, which caused yet another issue to appear: in very big worlds (like Fish!), moving physically in your playspace would sometimes snap the physbones to different parts in 3D space, most likely due to floating point precision errors.
 There's also the issue of squish and stretch conflicting with the system I have for squishing breasts together. While stretch and squish is great, is also has some quirks, like how collisions will often cause the bone to squish or stretch completely due to a lack of friction. This meant that I had to make the system for squishing breasts together have priority over the stretch and squish one. 
-I would love for VRChat to add a friction value to prevent this, and to fix the massive jitter that occurs when moving around when the stretch and squish feature is active.
+I would love for VRChat to add a friction value to prevent this, and for them to also fix the massive jitter that occurs when moving around when the stretch and squish feature is active.
 
 # Masks vs Geonodes
 Something I noticed while making my previous bases is that performance when posing or animating in Blender was not good. I pinpointed the mask modifiers as the culprit, which is what was being used to hide specific parts of meshes. It drastically reduces framerate in the viewport, so I tried making an alternative using a geonodes setup. It's not perfect, it leaves artifacts on the surrounding normals when mesh is hidden, but it seems to perform much better.

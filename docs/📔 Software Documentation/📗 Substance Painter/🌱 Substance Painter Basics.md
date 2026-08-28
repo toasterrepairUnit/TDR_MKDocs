@@ -21,6 +21,9 @@ Once installed, you'll see a new drop down menu named "Universal" which allows y
 >Additionally, if your Substance Painter version is too low, certain features may not be able to be converted.
 
 I've made most of my projects with a relatively old version of Substance, so this step may be unnecessary in a lot of cases.
+
+>[!danger]
+Once a Universal Substance Painter Project is opened, I strongly advise you to immediately save the project as a regular Substance Painter file, or else your changes may not be saved in the event of a crash. Autosave may not function until you save the project normally.
 # Opening the file
 When opening a Substance Painter file, you should see something similar to this:
 
