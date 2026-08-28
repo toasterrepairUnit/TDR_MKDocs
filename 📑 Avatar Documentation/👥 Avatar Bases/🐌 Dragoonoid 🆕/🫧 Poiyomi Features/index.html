@@ -3393,7 +3393,7 @@ That said, an animation also substracts the decal from the "1B" global mask in o
 </div>
 <h1 id="decals">Decals<a class="headerlink" href="#decals" title="Permanent link">&para;</a></h1>
 <p>Used for nipple pasties, leggings &amp; arm warmers (base color, and another to allow a tiling texture to sit above the leggings, as the detail texture would get replaced by decals.
-Leggings texture: applies</p>
+Leggings texture: applies a cloth texture to the leggings due to issues when using the detail map section.</p>
 <h1 id="matcap">Matcap<a class="headerlink" href="#matcap" title="Permanent link">&para;</a></h1>
 <p>Used on the goo, hair, the subtle scales, eye shine and the Wet effect.</p>
 <table>
@@ -3419,8 +3419,11 @@ Leggings texture: applies</p>
 <p>R Channel: Metallic
 G Channel: Glossiness
 B Channel: Reusing Glossiness
-A Channel: Unused</p>
+A Channel: Unused on this avatar</p>
 </div>
+<h1 id="emissions">Emissions<a class="headerlink" href="#emissions" title="Permanent link">&para;</a></h1>
+<p>On the Face material, eyes glow slightly as a stylistic choice.
+On the Body material, the first emission slot does not have anything, but contains animations to prevent emissions from showing up on the leggings. If you have emissives on the Body and don't want them to glow through the leggings or arm warmers, you can just use this slot.</p>
 <h2 id="uv-map-slots">UV map slots<a class="headerlink" href="#uv-map-slots" title="Permanent link">&para;</a></h2>
 <p>The first UV map in this avatar is used for textures. The second is for the UV tile discard function. The third one is used for the leggings/arm warmers, and the 4rth is specifically for the nipple pasties.</p>
 <p><img alt="Dragoo_UVMaps.png" src="../Static/Dragoo_UVMaps.png" /></p>
@@ -3436,10 +3439,13 @@ A Channel: Unused</p>
 <td><img alt="Dragoo_UVClothing.png" src="../Static/Dragoo_UVClothing.png" /></td>
 <td><img alt="Dragoo_UVPasties.png" src="../Static/Dragoo_UVPasties.png" /></td>
 </tr>
+<tr>
+<td>### Clothing UV map:</td>
+<td></td>
+</tr>
 </tbody>
 </table>
-<h3 id="clothing-uv-map">Clothing UV map:<a class="headerlink" href="#clothing-uv-map" title="Permanent link">&para;</a></h3>
-<p>It is specifically unwrapped to only have the leg and arms take up the UV space, while the rest of the body is small and in the corner. this allows the use of much smaller textures instead of having a duplicate of the main body, and the squared UVs allow for detail textures to align at the seams instead of being at an angle.</p>
+<p>It is specifically unwrapped to only have the leg and arms take up the UV space, while the rest of the body is small and in the corner. this allows the use of much smaller textures instead of having a duplicate of the main body, and the squared UVs allow for detail textures to align at the seams.</p>
 <h3 id="pasties-uv-map">Pasties UV map<a class="headerlink" href="#pasties-uv-map" title="Permanent link">&para;</a></h3>
 <p>Unwrapped for the pasties decal on the Misc material. This unwrap of the breasts is not as warped as the main texture, and does not have the seam nearly as close to the tip of the breasts, allowing more room to shrink or grow the pasties with breast size.</p>
 <h2 id="uv-tile-discard">UV Tile Discard<a class="headerlink" href="#uv-tile-discard" title="Permanent link">&para;</a></h2>
@@ -3460,18 +3466,18 @@ Uses a mask that prevents it from showing up on your hands, as it shows up in yo
 R: Metallics
 G: Glossiness
 B: Mask used to prevent wetness matcap from showing up on eyes
-A:Ambient Occlusion</p>
+A: Ambient Occlusion</p>
 <p>Slot 2: Leggings mask
 R: Leggings
 G: Arm Warmers
-B: Stripes (Unused but could be used by user for changing colors)
+B: Stripes (Unused)
 A: Both Arm Warmers and Leg Warmers</p>
 <h3 id="goo">Goo<a class="headerlink" href="#goo" title="Permanent link">&para;</a></h3>
 <p>Slot 1: Reflections and Specular
-R:Metallic
-G:Glossiness
-B:Unused
-A:Unused</p>
+R: Metallic
+G: Glossiness
+B: Unused
+A: Unused</p>
 <p>Slot 2: Masks mainly used for different matcaps.
 R: Dots
 G: Chin and Wrist Goo
