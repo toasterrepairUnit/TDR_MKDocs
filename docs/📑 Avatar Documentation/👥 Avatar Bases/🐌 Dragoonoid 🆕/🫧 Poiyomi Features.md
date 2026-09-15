@@ -30,7 +30,7 @@ Used on the goo, hair, the subtle scales, eye shine and the Wet effect.
 Notably, on the body, the wet effect matcap has a tiling custom normal map in order to give the illusion that the droplets are round and bulging out from the mesh. It uses the Blue Channel of the Reflections & Specular Global mask to mask out the effect where needed.
 # Reflections and Specular
 
-This slot is empty as it uses the global mask function under "GSAA & Advanced Controls"
+The metallics and specular map is slotted in for the Body material in order to provide more control using the global masks, mainly when it comes to switching between leggings and latex.
 
 >[!note]
 >These are the settings for GSAA and advanced controls in Reflections & Specular, these are not listing the contents
@@ -39,6 +39,12 @@ R Channel: Metallic
 G Channel: Glossiness
 B Channel: Reusing Glossiness
 A Channel: Unused on this avatar
+
+# Clearcoat
+Used for the Latex reflective effect on the leggings. Essentially used in order to provide a fallback reflection in case the world lacks one.
+
+# Subsurface Scattering
+Refer to [[📚 Understanding Poiyomi#Subsurface Scattering]]
 
 # Emissions
 On the Face material, eyes glow slightly as a stylistic choice.

@@ -19,18 +19,24 @@ These have a paint bucket icon. It allows users to add a texture to control the 
 
 In some of my avatars, On the markings mask, you'll notice these fill layer effects are sometimes alternate markings which can be turned on or off if desired with the eye icon.
 
+In my more recent projects, you'll notice these fill layers are practically on every mask. This is done for performance reasons. 
+
+Substance Painter saves every single brush stroke you make, which drastically slows down the project when hundreds of thousands of brush strokes are saved, and can cause crashing. To mitigate this, the masks are saved as textures and re-imported into fill layer effects, which gets rid of all the brush strokes.
+
 ## Paint Layer Effect
 
 Instead of being restricted to painting on the mask itself and having only one flat layer, these allow you to use multiple separate paint-able layers within the same mask. If you want to make changes to a mask but are too scared to mess it up, use a paint layer effect to make changes that are non-destructive and easily removable.
 
 >[!note]
-> Paint Layer effects will take priority over the main mask.
+> Layer effects will take priority over the main mask.
 
-To create your own paint layer on a mask, right click the mask and click "Add paint"
+To create your own paint layer on a mask, right click the mask and click "Add paint".
 
 | Add Paint Layer Effect                    |
 | ----------------------------------------- |
 | ![[Proto_Substance_PaintLayerCustom.png]] |
+>[!warning]
+>Make sure to select the paint layer effect before painting on the model!
 ## Filter Layer Effect
 Filter layer effects contain a lot of options relating to adjustments to color or brightness.
 

@@ -73,7 +73,7 @@ To recap:
 
 - When Boobsize is at 0.0:         The Pecs blendshape is active
 - When Boobsize is at 0.2:         Boobsmall is active
-- When Boobsize is at 0.5:         The (very generous) default size is active
+- When Boobsize is at 0.5:         The (generous) default size is active
 - When Boobsize is at 1.0:        Boob Big is active.
 
 - When Boobsize is at 0.0 and Chub is at 1.0:         The Chub body blendshape and the pecs are active

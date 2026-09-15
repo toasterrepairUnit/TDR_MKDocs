@@ -21,10 +21,12 @@ There are 4 Substance painter Projects for the Dragoonoid:
 >[!note]
 >A crash can sometimes occur when trying to open Substance Painter project files directly through your file explorer. If you experience crashing when opening a file, open Substance Painter and open the file using Substance's "File>Open" menu
 
-There is currently no way to switch between UV maps in Substance, which is part of the reason Leggings are a separate project.
-
 >[!warning]
 >If you plan on using both the SFW and NSFW versions of the avatar, use the NSFW version of the Substance Painter Project! It will export both SFW and NSFW versions!
+
+# Paint Layer Effects
+If you find yourself unable to paint on masks, I recommend becoming familiar with Paint Layer Effects in [[🌳 Substance Painter Advanced#Paint Layer Effect]].
+
 # Alternate layers
 An optional layer for preset markings is included. Experiment and have fun!
 An optional layer also puts lipstick on the bottom lip.
@@ -38,7 +40,12 @@ An optional layer also puts lipstick on the bottom lip.
 | ![[Dragoo_LipStick.png]] |
 
 # Leggings
-Due to the leggings using a different UV map and being a decal option, it complicates things if a user wants to change the metallics and specular map of the leggings.
+I recommend only changing the colors or patterns for the leggings. I provided a latex toggle in-game since I figured a lot of people might want to change their leggings to that.
+
+Replacing metallics and specular on Poiyomi is a little tricky with this setup. Normally, you could replace the existing metallics and specular with a version of the body that has the leggings on, but because the leggings use their own UV map, and because we're able to toggle the arm warmers or leg warmers using masks, This complicates things. We can't replace it with a global mask containing the desired values, because then it would apply it to both the legs and arms, regardless of which one is toggled. 
+
+I experimented with assigning an overlaid material on top of the body, which would have simplified things greatly, but this method relies on the last material slot always being Body. There doesn't seem to be a way to control the material order when exporting from Blender or when importing into Unity, and because of this, I wasn't able to apply this technique on the NSFW version and decided to stick with the decal method.
+
 ## Anchors
 
 This project has a lot of anchors. It's a good idea to become familiar with them before working on the project.
