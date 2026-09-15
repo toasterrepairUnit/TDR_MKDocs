@@ -3483,13 +3483,15 @@
 <h2 id="fill-layer-effect">Fill Layer Effect<a class="headerlink" href="#fill-layer-effect" title="Permanent link">&para;</a></h2>
 <p>These have a paint bucket icon. It allows users to add a texture to control the mask, or to overlap multiple textures within that mask.</p>
 <p>In some of my avatars, On the markings mask, you'll notice these fill layer effects are sometimes alternate markings which can be turned on or off if desired with the eye icon.</p>
+<p>In my more recent projects, you'll notice these fill layers are practically on every mask. This is done for performance reasons. </p>
+<p>Substance Painter saves every single brush stroke you make, which drastically slows down the project when hundreds of thousands of brush strokes are saved, and can cause crashing. To mitigate this, the masks are saved as textures and re-imported into fill layer effects, which gets rid of all the brush strokes.</p>
 <h2 id="paint-layer-effect">Paint Layer Effect<a class="headerlink" href="#paint-layer-effect" title="Permanent link">&para;</a></h2>
 <p>Instead of being restricted to painting on the mask itself and having only one flat layer, these allow you to use multiple separate paint-able layers within the same mask. If you want to make changes to a mask but are too scared to mess it up, use a paint layer effect to make changes that are non-destructive and easily removable.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Paint Layer effects will take priority over the main mask.</p>
+<p>Layer effects will take priority over the main mask.</p>
 </div>
-<p>To create your own paint layer on a mask, right click the mask and click "Add paint"</p>
+<p>To create your own paint layer on a mask, right click the mask and click "Add paint".</p>
 <table>
 <thead>
 <tr>
@@ -3502,6 +3504,10 @@
 </tr>
 </tbody>
 </table>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Make sure to select the paint layer effect before painting on the model!</p>
+</div>
 <h2 id="filter-layer-effect">Filter Layer Effect<a class="headerlink" href="#filter-layer-effect" title="Permanent link">&para;</a></h2>
 <p>Filter layer effects contain a lot of options relating to adjustments to color or brightness.</p>
 <h2 id="generator-layer-effect">Generator Layer Effect<a class="headerlink" href="#generator-layer-effect" title="Permanent link">&para;</a></h2>

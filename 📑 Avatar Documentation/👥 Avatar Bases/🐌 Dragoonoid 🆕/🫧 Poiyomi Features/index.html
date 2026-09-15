@@ -3412,7 +3412,7 @@ Leggings texture: applies a cloth texture to the leggings due to issues when usi
 </table>
 <p>Notably, on the body, the wet effect matcap has a tiling custom normal map in order to give the illusion that the droplets are round and bulging out from the mesh. It uses the Blue Channel of the Reflections &amp; Specular Global mask to mask out the effect where needed.</p>
 <h1 id="reflections-and-specular">Reflections and Specular<a class="headerlink" href="#reflections-and-specular" title="Permanent link">&para;</a></h1>
-<p>This slot is empty as it uses the global mask function under "GSAA &amp; Advanced Controls"</p>
+<p>The metallics and specular map is slotted in for the Body material in order to provide more control using the global masks, mainly when it comes to switching between leggings and latex.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>These are the settings for GSAA and advanced controls in Reflections &amp; Specular, these are not listing the contents</p>
@@ -3421,6 +3421,10 @@ G Channel: Glossiness
 B Channel: Reusing Glossiness
 A Channel: Unused on this avatar</p>
 </div>
+<h1 id="clearcoat">Clearcoat<a class="headerlink" href="#clearcoat" title="Permanent link">&para;</a></h1>
+<p>Used for the Latex reflective effect on the leggings. Essentially used in order to provide a fallback reflection in case the world lacks one.</p>
+<h1 id="subsurface-scattering">Subsurface Scattering<a class="headerlink" href="#subsurface-scattering" title="Permanent link">&para;</a></h1>
+<p>Refer to <a href="../../../../%F0%9F%93%94%20Software%20Documentation/%F0%9F%93%98%20Poiyomi/%F0%9F%93%9A%20Understanding%20Poiyomi/#subsurface-scattering">📚 Understanding Poiyomi#Subsurface Scattering</a></p>
 <h1 id="emissions">Emissions<a class="headerlink" href="#emissions" title="Permanent link">&para;</a></h1>
 <p>On the Face material, eyes glow slightly as a stylistic choice.
 On the Body material, the first emission slot does not have anything, but contains animations to prevent emissions from showing up on the leggings. If you have emissives on the Body and don't want them to glow through the leggings or arm warmers, you can just use this slot.</p>
